@@ -189,7 +189,7 @@ window.KARTY = [
      slova:[["","mu"],["","lu"],["","su"],["","sú"],["","au"],["","mamu"],["","lamu"],["","misu"]]},
     {typ:"hadanka", text:"Mám ho na hlave zľava aj sprava a počúvam ním rozprávky. Začína sa na U. Čo je to?", odpoved:"Ucho 👂"},
     {typ:"spolu", text:"Hra na sovu Hu: rodič hovorí slová. Keď dieťa počuje U (krátke aj dlhé ú), zamáva krídlami a zahúka uuu. Keď U nepočuje, sedí ticho na konári. Slová: ucho, mama, uhorka, sova, bubon, les, ruka, oko, dúha, slnko. Potom sa vymeňte. Na koniec si môžete pospájať slabiky v Písmenkových kockách (tlačidlo nižšie)."},
-    {typ:"tlac", nadpis:"Píšeme", text:"Kým bude hotový list na písané u, zopakujte si písané s a S: obťahovanie podľa šípky, bodky, potom samo, na konci slabiky a slová. Stačí pár riadkov denne.", poznamka:"A4, čiernobiele. Zhora nadol je pomoc čoraz menšia. Píšte mäkkou ceruzkou.", subor:"sjl-pisanie-s.pdf"}
+    {typ:"tlac", nadpis:"Píšeme", text:"Nové písané u a U na jednej strane. Najprv obťahovanie sivých písmen podľa šípky, potom bodky, potom samo. Na konci slabiky mu, lu, su, Su a slová osu, mamu, lamu, silu. Stačí kúsok denne.", poznamka:"A4, čiernobiele. Zhora nadol je pomoc čoraz menšia. Píšte mäkkou ceruzkou.", subor:"sjl-pisanie-u.pdf"}
   ]},
 
 /* =========================================================
