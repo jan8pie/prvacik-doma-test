@@ -40,11 +40,82 @@ window.KARTY = [
    ========================================================= */
 
 /* =========================================================
-   TÝŽDEŇ 7. – 13. 12. 2026 (rozpracované: SJL na písmeno U)
-   Jan 4. 12.: trieda začala písmeno U (malé aj veľké) 3. 12.
+   TÝŽDEŇ 7. – 13. 12. 2026
+   Jan 4. 12.: SJL písmeno U (malé aj veľké, od 3. 12.), MAT číslo 8 a od 7. 12. číslo 9.
+   ANJ upevňuje zvieratká z farmy a farby (u3). V piatok opakovanie MAT, v sobotu Kniha týždňa.
    ========================================================= */
 
+/* ---------- 12. 12. 2026 (sobota, víkendová rodinná karta) ---------- */
+{ id:"sjl-kniha-tyzdna-dec", datum:"2026-12-12", predmet:"SJL", obr:"📚", kod:"SJL-RU-1",
+  nazov:"Kniha týždňa: čítame spolu a hádame, čo bude ďalej",
+  uvod:"Víkendová rodinná karta: knihu z police alebo knižnice si dnes vyberá dieťa. Pred čítaním spolu hádate podľa obalu, počas čítania sa zastavíte len párkrát a necháte dieťa rozprávať.",
+  meta:["celá rodina","10 – 15 minút","akákoľvek kniha, ktorú si vyberie dieťa"],
+  stdn:"ŠVP SJL, Počúvanie a porozumenie: „vytváranie predstáv o obsahu textu podľa ilustrácie alebo nadpisu“",
+  bloky:[
+    {typ:"spolu", text:"Pred čítaním si spolu prezrite obal a nadpis — rodič háda prvý, o čom kniha asi bude, potom háda dieťa. Počas čítania sa zastavte najviac raz na dvojstranu, väčšinu strán len čítajte. Keď dieťa odpovedá, zopakujte jeho odpoveď a pridajte jeden detail. Pri známej knihe alebo rýmoch občas nedočítajte posledné slovo vety a nechajte dieťa doplniť ho. Po čítaní stačí jedna otázka: čo sa ti páčilo najviac?"},
+    {typ:"rozhovor", zacni:"„Dnes vyberáš knihu ty. Ja podľa obalu hádam, že bude o… A čo myslíš ty?“",
+     otazky:["Kto je na tomto obrázku a čo práve robí?","Čo sa stane, keď otočíme stranu? Prečo si to myslíš?","Keby si bol v tejto knihe ty, čo by si urobil inak?"],
+     preteba:"Nie je to skúšanie: keď dieťa nevie alebo chce len počúvať, otázky vynechajte a čítajte ďalej. Tú istú knihu pokojne čítajte aj viackrát — pri opakovanom čítaní deti rozprávajú oveľa viac."}
+  ]},
+
+/* ---------- 11. 12. 2026 (piatok, opakovanie) ---------- */
+{ id:"mat-co-uz-viem-0-7", datum:"2026-12-11", predmet:"MAT", obr:"⭐", kod:"MAT-CO-2",
+  nazov:"Čo už viem: nula, porovnávanie a rozklad do 7",
+  uvod:"Krátke opakovanie spred dvoch a štyroch týždňov: čo robí nula, kto je väčší a rozklad čísel 6 a 7. Dve rýchle hádanky, rozklad na tablete a krátky rozhovor o tom, čo už ide bez rozmýšľania.",
+  meta:["dieťa samo aj s rodičom","5 minút","tablet"],
+  stdn:"ŠVP MAT, Čísla a operácie s číslami: „aplikovanie metód porovnávania – väčší, menší, rovný, najväčší, najmenší“",
+  bloky:[
+    {typ:"hadanka", text:"V košíku bolo 6 jabĺk a všetkých 6 sme zjedli. Koľko jabĺk ostalo v košíku?", odpoved:"0 jabĺk (6 − 6 = 0)"},
+    {typ:"aktivita", text:"Rozlož číslo na dve časti. Koľko kociek chýba?",
+     hra:{druh:"rozklad", urovne:[["●","Ľahšie",5],["●●","Bežné",6],["●●●","Výzva",7]], predvolena:1, kol:3}},
+    {typ:"hadanka", text:"Zvieratká stoja v rade: prvý je ježko, druhá veverička, tretia sova. Kto stojí pred sovou?", odpoved:"Veverička 🐿️"},
+    {typ:"rozhovor", zacni:"„Pozri, koľko čísel už vieš: 0, 1, 2, 3, 4, 5, 6, 7 a teraz už aj 8 a 9. Ktoré sa ti píše najľahšie?“",
+     otazky:["Čo je viac: 7, alebo 5? A čo je menej: 0, alebo 2?","Koľko je 7 bez nuly? Prečo sa číslo nezmenilo?","Vymysli pre mňa jednu príbehovú úlohu na plus alebo mínus do 7."],
+     preteba:"Opakovanie po dvoch až štyroch týždňoch upevňuje staršie učivo bez stresu. Nehodnoťte, len pochváľte, čo si dieťa pamätá. Riešenie: 7, 0 · 7 (nula nič neuberie)."}
+  ]},
+
+/* ---------- 10. 12. 2026 (štvrtok) ---------- */
+{ id:"anj-yes-no-farm", datum:"2026-12-10", predmet:"ANJ", obr:"✅", kod:"ANJ-IN-1", slovnik:"u3",
+  nazov:"Yes or no? Smiešna farma",
+  uvod:"Rodič alebo tablet povie vetu o zvieratku z farmy — niekedy pravdu, niekedy nezmysel: „A pig is blue.“ Dieťa s úsmevom odpovie „Yes!“ alebo „No!“ a opraví ju.",
+  meta:["spolu s rodičom","5 minút","tablet so zvukom"],
+  stdn:"ŠVP ANJ, Ústny prejav: „Zrozumiteľne vysloviť jednotlivé hlásky a obmedzený počet naučených slov a slovných spojení.“",
+  bloky:[
+    {typ:"pocuvanie", text:"Vypočuj si vetu a povedz nahlas Yes alebo No.",
+     slova:[["🐷","A pig is pink."],["🦆","A duck is purple."],["🐄","A cow is big."],["🐑","A sheep is white."],["🐴","A horse is green."],["🐔","A hen is small."]]},
+    {typ:"spolu", text:"Smiešne vety: rodič hovorí krátke vety po anglicky a občas schválne vymyslí hlúposť, napríklad „A cow is yellow“ alebo „A duck can fly“. Dieťa kričí „Yes!“ alebo „No!“ a pri „No!“ môže ukázať správnu farbu. Potom vymýšľa smiešne vety dieťa."},
+    {typ:"hadanka", text:"Is a horse blue? Yes or no?", napoveda:"Je kôň modrý? Áno alebo nie?", odpoved:"No! A horse is brown (or black or white). 🐴"}
+  ]},
+
+{ id:"mat-trojicka-8-9", datum:"2026-12-10", predmet:"MAT", obr:"🎯", kod:"MAT-CO-4",
+  nazov:"Do vrecka: koľko chýba do 8 a do 9?",
+  uvod:"Rýchla hra bez pomôcok na cestu zo školy alebo pred spaním. Rodič povie číslo, napríklad 5, a dieťa bleskovo doplní, koľko chýba do 8 (3) alebo do 9 (4).",
+  meta:["spolu s rodičom","2 minúty","nič"],
+  stdn:"ŠVP MAT, Čísla a operácie s číslami: „modelovanie a využívanie rôznych rozkladov čísel“",
+  bloky:[
+    {typ:"rozhovor", zacni:"„Hráme hru na doplňovačku. Ja poviem číslo a ty povieš, koľko chýba do 8.“",
+     otazky:["Mám 6, koľko chýba do 8? A keď mám 4?","Teraz dopĺňame do 9: mám 7, koľko chýba do 9? A keď mám 5?","Myslím si číslo: keď k nemu pridáš 3, dostaneš 9. Aké číslo si myslím?"],
+     preteba:"Dopĺňanie do 8 a 9 pripravuje na počítanie cez desiatku. Ak dieťa potrebuje prsty, je to úplne v poriadku. Riešenie: 2, 4 · 2, 4 · myslím si číslo 6."},
+    {typ:"spolu", text:"Blesková ping-pong hra: najprv dopĺňate do 8 (rodič: „7“, dieťa: „1“; „3“ → „5“; „8“ → „0“; „2“ → „6“). Potom prepnete na 9 („8“ → „1“; „6“ → „3“; „4“ → „5“; „9“ → „0“). Na záver sa vymeňte — čísla hovorí dieťa a kontroluje, či rodič odpovedá správne."},
+    {typ:"hadanka", text:"Na strome sedí 9 vrabcov. Časť odletela a ostali 4 vrabce. Koľko vrabcov odletelo?", odpoved:"5 vrabcov (9 − 4 = 5)"}
+  ]},
+
 /* ---------- 9. 12. 2026 (streda) ---------- */
+{ id:"mat-devat-9", datum:"2026-12-09", predmet:"MAT", obr:"🚂", kod:"MAT-CO-5",
+  nazov:"Číslo 9: vláčik pridáva aj uberá do 9",
+  uvod:"Nové číslo týždňa je 9 — o jedno viac ako 8. S veveričkou a robotom Bipom počítame príbehy do 9, na tablete uberáme kocky a doma hráme vláčik počítania.",
+  meta:["dieťa samo aj s rodičom","8 minút","tablet, 9 kociek alebo fazúľ"],
+  stdn:"ŠVP MAT, Čísla a operácie s číslami: „analyzovanie a navrhovanie metód riešenia jednoduchých slovných úloh na sčítanie a odčítanie – zväčšenie/zmenšenie čísla o niekoľko jednotiek“",
+  bloky:[
+    {typ:"hadanka", text:"Veverička našla 5 orieškov pod stromom a 4 oriešky pri plote. Koľko orieškov má spolu?", odpoved:"9 orieškov (5 + 4 = 9)"},
+    {typ:"hadanka", text:"Robot Bip niesol 9 kociek a 3 kocky položil na stôl. Koľko kociek mu ostalo v rukách?", odpoved:"6 kociek (9 − 3 = 6)"},
+    {typ:"aktivita", text:"Koľko kociek ostane? Časť kociek odskočí nabok. Pri Výzve dieťa najprv odhadne.",
+     hra:{druh:"kocky", rezim:"uber", urovne:[["●","Ľahšie",{max:7}],["●●","Bežné",{max:9}],["●●●","Výzva",{max:10}]], predvolena:1, kol:4}},
+    {typ:"spolu", text:"Vláčik počítania: na stôl dajte 9 kociek ako cestujúcich. Rodič rozpráva krátky príbeh po staniciach: „Vláčik vezie 6 cestujúcich. Na prvej stanici nastúpia 3. Koľko ich je teraz? (9.) Na ďalšej stanici vystúpia 2. Koľko ostalo? (7.)“ Dieťa hýbe kockami a počíta. Potom vymýšľa stanice dieťa."},
+    {typ:"rozhovor", zacni:"„Keď máš 8 prstov a pridáš ešte 1, koľko ich máš spolu?“",
+     otazky:["Koľko chýba číslu 6 do 9?","Aké dva príklady na plus a dva na mínus vieš spraviť z trojičky čísel 4, 5 a 9?","Ktoré číslo je medzi 7 a 9? A ktoré je hneď po 9?"],
+     preteba:"Trojička 4, 5, 9 ukazuje, že sčítanie a odčítanie spolu súvisia: 4 + 5 = 9, 5 + 4 = 9, 9 − 4 = 5, 9 − 5 = 4. Číslo 10 je tu len ako ochutnávka v otázke, počítať s ním ešte netreba."}
+  ]},
 { id:"sjl-citame-u", datum:"2026-12-09", predmet:"SJL", obr:"📖", pismenka:"AMELIJOSU:postav", kod:"SJL-RV-1",
   nazov:"Čítame slová a vety s U: Ema má malú lamu",
   uvod:"S písmenom U už vieme prečítať prvé celé vety: Ema má malú lamu. Samo má misu. Dieťa číta slová aj dlhšie vety nahlas, tablet ho skontroluje a potom spolu zložíte tajný odkaz na papierik.",
@@ -62,6 +133,17 @@ window.KARTY = [
   ]},
 
 /* ---------- 8. 12. 2026 (utorok) ---------- */
+{ id:"anj-i-spy-farm", datum:"2026-12-08", predmet:"ANJ", obr:"👀", kod:"ANJ-RE-2", slovnik:"u3",
+  nazov:"I spy on the farm: farby a zvieratká",
+  uvod:"Hra I spy spája farby a zvieratká z farmy: „I spy something pink. A pig!“ Dieťa počúva krátke vety na tablete, opakuje a potom hádate farby a zvieratká okolo seba.",
+  meta:["spolu s rodičom","5 minút","tablet so zvukom"],
+  stdn:"ŠVP ANJ, Počúvanie s porozumením: „Rozoznať bežné, známe slová za predpokladu, že sú vyslovené zreteľne a pomaly v známom kontexte.“",
+  bloky:[
+    {typ:"pocuvanie", text:"Vypočuj si vetu, zopakuj ju a ukáž na správny obrázok.",
+     slova:[["🐷","A pink pig."],["🐑","A white sheep."],["🐴","A brown horse."],["🦆","A yellow duck."],["🐄","A black and white cow."],["🐔","A red hen."]]},
+    {typ:"spolu", text:"Hra I spy: rodič vyberie v izbe (alebo na obrázku) vec známej farby a povie: „I spy something green.“ Dieťa hľadá očami a ukáže vec. Keď vie po anglicky aj názov (book, bag, pencil, duck), povie ho. Potom háda rodič a dieťa hovorí: „I spy something red.“"},
+    {typ:"hadanka", text:"I spy something white. It lives on a farm and says baa. What is it?", napoveda:"Vidím niečo biele. Býva na farme a robí béé. Čo je to?", odpoved:"A sheep – ovečka 🐑"}
+  ]},
 { id:"sjl-u-kratke-dlhe", datum:"2026-12-08", predmet:"SJL", obr:"🦉", kod:"SJL-PP-2",
   nazov:"Krátke u a dlhé ú: kedy tlieskame a kedy ťaháme?",
   uvod:"Malé u a veľké U, krátke u a dlhé ú. Dnes bez tabletu: dieťa počúva rozdiel medzi krátkym u (ruka) a dlhým ú (dúha), lúšti hádanky po slabikách a hľadá u aj U na nadpisoch doma.",
@@ -78,6 +160,20 @@ window.KARTY = [
   ]},
 
 /* ---------- 7. 12. 2026 (pondelok) ---------- */
+{ id:"mat-osem-8", datum:"2026-12-07", predmet:"MAT", obr:"🐙", kod:"MAT-CO-4",
+  nazov:"Číslo 8: koľko je spolu a rozklad osmičky",
+  uvod:"Chobotnica má 8 chápadiel, pavúk 8 nôh. Dnes upevňujeme číslo 8: rozklad osmičky na dve kôpky (napr. 5 a 3) na tablete aj domáca hra s dvoma tanierikmi.",
+  meta:["dieťa samo aj s rodičom","8 minút","tablet, 8 gombíkov alebo kociek, 2 tanieriky"],
+  stdn:"ŠVP MAT, Čísla a operácie s číslami: „modelovanie a využívanie rôznych rozkladov čísel“",
+  bloky:[
+    {typ:"aktivita", text:"Rozlož číslo na dve časti. Koľko kociek chýba?",
+     hra:{druh:"rozklad", urovne:[["●","Ľahšie",7],["●●","Bežné",8],["●●●","Výzva",9]], predvolena:1, kol:3}},
+    {typ:"spolu", text:"Dva tanieriky pre osmičku: položte pred dieťa 8 gombíkov alebo kociek a dva malé tanieriky. Dieťa rozdelí všetkých 8 kúskov na dva tanieriky a povie príklad, napríklad 5 + 3 = 8. Potom nájdite iné rozdelenie: koľko spôsobov nájdete? Na záver skúste hru so zakrytým tanierikom: rodič zakryje jeden tanierik rukou a dieťa podľa druhého uhádne, koľko je pod rukou."},
+    {typ:"rozhovor", zacni:"„Chobotnica má 8 chápadiel. Keby jej 2 schovala za kameň, koľko by sme videli?“",
+     otazky:["Koľko je 4 a 4 spolu? A koľko je 5 a 3?","Ktoré číslo je o 1 menšie ako 8 a ktoré je o 1 väčšie ako 8?","Ježko Bodliak má 8 jabĺk a chce ich rozdeliť dvom veveričkám rovnako. Koľko dostane každá?"],
+     preteba:"Osmička je prvé väčšie číslo, ktoré sa dá pekne rozdeliť napoly (4 a 4). Pomáha aj rozklad cez päťku (5 a 3). Riešenie: 8, 8 · 7 a 9 · každá veverička dostane 4 jablká."},
+    {typ:"hadanka", text:"Mám 8 nôh a tkám jemnú sieť v rohu izby. Kto som?", odpoved:"Pavúk 🕷️"}
+  ]},
 { id:"sjl-u-ucho-uhorka", datum:"2026-12-07", predmet:"SJL", obr:"👂", pismenka:"AMELIJOSU:spoj", kod:"SJL-PP-2",
   nazov:"Písmeno U: ucho, uhorka, húka sova",
   uvod:"Nové písmeno týždňa: malé u aj veľké U. Znie ako húkanie sovy alebo vietor za oknom: uuu. Dieťa si precvičí uši na hlásku U, prečíta prvé slabiky a jednoduché slová s u a zahrá sa na sovu Hu.",
