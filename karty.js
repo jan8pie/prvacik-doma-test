@@ -40,6 +40,61 @@ window.KARTY = [
    ========================================================= */
 
 /* =========================================================
+   TÝŽDEŇ 7. – 13. 12. 2026 (rozpracované: SJL na písmeno U)
+   Jan 4. 12.: trieda začala písmeno U (malé aj veľké) 3. 12.
+   ========================================================= */
+
+/* ---------- 9. 12. 2026 (streda) ---------- */
+{ id:"sjl-citame-u", datum:"2026-12-09", predmet:"SJL", obr:"📖", pismenka:"AMELIJOSU:postav", kod:"SJL-RV-1",
+  nazov:"Čítame slová a vety s U: Ema má malú lamu",
+  uvod:"S písmenom U už vieme prečítať prvé celé vety: Ema má malú lamu. Samo má misu. Dieťa číta slová aj dlhšie vety nahlas, tablet ho skontroluje a potom spolu zložíte tajný odkaz na papierik.",
+  meta:["dieťa samo aj s rodičom","5 minút","tablet so zvukom, papierik a ceruzka"],
+  stdn:"ŠVP SJL, Elementárne čítanie: „čítanie slabík, slov, viet a krátkych textov s postupne sa zvyšujúcou náročnosťou“",
+  bloky:[
+    {typ:"pocuvanie", citanie:true, jazyk:"sk-SK", text:"Najprv prečítaj nahlas. Potom ťukni na kartičku a skontroluj sa.",
+     slova:[["","silu"],["","malú"],["","moju"],["","usmeje"],["","Emil má silu."],["","Samo má misu."],["","Ema má malú lamu."],["","Mama a Ela sú milé."]]},
+    {typ:"hadanka", text:"Kto má v dnešnom čítaní malú lamu: Ema, alebo Samo?", odpoved:"Ema 🦙"},
+    {typ:"spolu", text:"Tajný odkaz na papierik: napíšte veľkými tlačenými písmenami krátku vetu, napríklad EMA MÁ MISU alebo SAMO SA USMEJE, a schovajte papierik na stôl alebo pod vankúš. Dieťa odkaz nájde a prečíta. Potom nech vymyslí krátku vetu ono a poskladá slová v Písmenkových kockách (tlačidlo nižšie)."},
+    {typ:"rozhovor", zacni:"„Dnes si prečítal celé vety s písmenom U. Ktorá veta sa ti páčila najviac?“",
+     otazky:["Čo mala Ema v našom čítaní? A čo mal Samo?","Všimol si si rozdiel medzi slovami malá a malú? Kedy povieme malá a kedy malú?","Vymysli vlastnú smiešnu vetu, v ktorej budú aspoň dve slová s písmenom U."],
+     preteba:"Písmeno U otvorilo štvrtý pád (mamu, lamu, misu), takže dieťa už dokáže čítať skutočné vety. Pri čítaní dlhšieho slova usmeje pomôže rozdeliť si ho prstom po slabikách: u – sme – je."},
+    {typ:"tlac", nadpis:"Píšeme", text:"Písané a a A na opakovanie: obťahovanie podľa šípky, bodky, potom samo, na konci slabiky a slová. Hodí sa k menám Ema, Ela a slovám z dnešného čítania.", poznamka:"A4, čiernobiele. Zhora nadol je pomoc čoraz menšia. Píšte mäkkou ceruzkou.", subor:"sjl-pisanie-a.pdf"}
+  ]},
+
+/* ---------- 8. 12. 2026 (utorok) ---------- */
+{ id:"sjl-u-kratke-dlhe", datum:"2026-12-08", predmet:"SJL", obr:"🦉", kod:"SJL-PP-2",
+  nazov:"Krátke u a dlhé ú: kedy tlieskame a kedy ťaháme?",
+  uvod:"Malé u a veľké U, krátke u a dlhé ú. Dnes bez tabletu: dieťa počúva rozdiel medzi krátkym u (ruka) a dlhým ú (dúha), lúšti hádanky po slabikách a hľadá u aj U na nadpisoch doma.",
+  meta:["spolu s rodičom","5 minút","kniha alebo leták, k listu ceruzka"],
+  stdn:"ŠVP SJL, Písaná produkcia: „sluchové identifikovanie a rozlišovanie zvukov, slov, slabík, hlások“",
+  bloky:[
+    {typ:"rozhovor", zacni:"„Počúvaj rozdiel: ucho a ústa. V ktorom slove držíme u dlhšie?“",
+     otazky:["Ktoré slovo má dlhé ú: ruka, alebo dúha?","Povedz, či počuješ krátke u alebo dlhé ú v slovách: bubon, múka, sukňa, kľúč.","Čo sa stane so slovom sud, keď namiesto krátkeho u povieš dlhé ú? A poznáš slovo, ktoré má na začiatku veľké U?"],
+     preteba:"Dĺžeň nad ú znamená, že samohlásku vyslovíme dlhšie. Riešenie: dlhé ú má dúha · krátke: bubon, sukňa; dlhé: múka, kľúč · zo sudu vznikne súd. Na veľké U sa začínajú napríklad mená Uršuľa, Urban alebo názov ulice na tabuli."},
+    {typ:"hadanka", text:"Poviem ti slovo po slabikách: u – hor – ka. Je zelená, chrumkavá a dávame ju do šalátu. Čo je to?", odpoved:"Uhorka 🥒"},
+    {typ:"hadanka", text:"Poviem ti slovo po slabikách: dú – ha. Objaví sa na oblohe, keď naraz prší aj svieti slnko. Čo je to?", odpoved:"Dúha 🌈"},
+    {typ:"spolu", text:"Krátke tlesknutie, dlhý had: rodič hovorí slová s u alebo ú. Pri krátkom u dieťa raz tleskne (ucho, ruka, bubon, guľa, sukňa). Pri dlhom ú natiahne ruky doširoka ako dlhého hada (dúha, múka, ústa, kľúč, lúka). Potom otvorte ľubovoľnú rozprávkovú knihu a za jednu minútu nájdite prstom tri malé u a jedno veľké U."},
+    {typ:"tlac", nadpis:"Píšeme", text:"Písané m a M na opakovanie: obťahovanie podľa šípky, bodky, potom samo, na konci slabiky a slová. Hodí sa k slovu mamu, ktoré už dieťa vie prečítať.", poznamka:"A4, čiernobiele. Zhora nadol je pomoc čoraz menšia. Píšte mäkkou ceruzkou.", subor:"sjl-pisanie-m.pdf"}
+  ]},
+
+/* ---------- 7. 12. 2026 (pondelok) ---------- */
+{ id:"sjl-u-ucho-uhorka", datum:"2026-12-07", predmet:"SJL", obr:"👂", pismenka:"AMELIJOSU:spoj", kod:"SJL-PP-2",
+  nazov:"Písmeno U: ucho, uhorka, húka sova",
+  uvod:"Nové písmeno týždňa: malé u aj veľké U. Znie ako húkanie sovy alebo vietor za oknom: uuu. Dieťa si precvičí uši na hlásku U, prečíta prvé slabiky a jednoduché slová s u a zahrá sa na sovu Hu.",
+  meta:["dieťa samo aj s rodičom","5 minút","tablet so zvukom, k listu ceruzka"],
+  stdn:"ŠVP SJL, Elementárne čítanie: „sluchové identifikovanie a rozlišovanie zvukov, slov, slabík, hlások“",
+  bloky:[
+    {typ:"rozhovor", zacni:"„Skús zahúkať ako sova Hu: húúú. A teraz len uuu. Aký tvar majú tvoje pery? Ako malý krúžok.“",
+     otazky:["Počuješ U na začiatku slova ucho? A v slove uhorka? A v slove auto?","Povedz dve veci, v ktorých počuješ U. Nemusí byť na začiatku, môže byť aj vnútri.","Kde počuješ U v slove ulica: na začiatku, v strede, alebo na konci? A v slove múka? A v slove mamu?"],
+     preteba:"Hláska U sa vyslovuje s okrúhlymi perami, podobne ako O, len užšie. V slove ulica je U na začiatku, v slove múka v strede (dlhé ú) a v slove mamu na konci. Malé tlačené u a veľké U vyzerajú takmer rovnako, líšia sa najmä veľkosťou."},
+    {typ:"pocuvanie", citanie:true, jazyk:"sk-SK", text:"Prečítaj nahlas prvé slabiky a slová s písmenom U. Potom ťukni na kartičku a skontroluj sa.",
+     slova:[["","mu"],["","lu"],["","su"],["","sú"],["","au"],["","mamu"],["","lamu"],["","misu"]]},
+    {typ:"hadanka", text:"Mám ho na hlave zľava aj sprava a počúvam ním rozprávky. Začína sa na U. Čo je to?", odpoved:"Ucho 👂"},
+    {typ:"spolu", text:"Hra na sovu Hu: rodič hovorí slová. Keď dieťa počuje U (krátke aj dlhé ú), zamáva krídlami a zahúka uuu. Keď U nepočuje, sedí ticho na konári. Slová: ucho, mama, uhorka, sova, bubon, les, ruka, oko, dúha, slnko. Potom sa vymeňte. Na koniec si môžete pospájať slabiky v Písmenkových kockách (tlačidlo nižšie)."},
+    {typ:"tlac", nadpis:"Píšeme", text:"Kým bude hotový list na písané u, zopakujte si písané s a S: obťahovanie podľa šípky, bodky, potom samo, na konci slabiky a slová. Stačí pár riadkov denne.", poznamka:"A4, čiernobiele. Zhora nadol je pomoc čoraz menšia. Píšte mäkkou ceruzkou.", subor:"sjl-pisanie-s.pdf"}
+  ]},
+
+/* =========================================================
    TÝŽDEŇ 30. 11. – 6. 12. 2026
    Nové písmeno ani číslo nie je potvrdené (stav.js 19. 11.), preto sada upevňuje
    O (hláska na začiatku a na konci, rýmy, čítanie slov s O) a číslo 7 (rozklad,
