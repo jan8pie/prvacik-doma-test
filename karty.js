@@ -129,6 +129,7 @@ window.KARTY = [
     {typ:"rozhovor", zacni:"„Dnes si prečítal celé vety s písmenom U. Ktorá veta sa ti páčila najviac?“",
      otazky:["Čo mala Ema v našom čítaní? A čo mal Samo?","Všimol si si rozdiel medzi slovami malá a malú? Kedy povieme malá a kedy malú?","Vymysli vlastnú smiešnu vetu, v ktorej budú aspoň dve slová s písmenom U."],
      preteba:"Písmeno U otvorilo štvrtý pád (mamu, lamu, misu), takže dieťa už dokáže čítať skutočné vety. Pri čítaní dlhšieho slova usmeje pomôže rozdeliť si ho prstom po slabikách: u – sme – je."},
+    {typ:"tlac", urovne:3, text:"List na celý týždeň: kde počuješ U, rovnaké slabiky, slová k obrázkom a vety s U. Výzva: čarovné U, prehádzané písmená a chyták s hlúpou vetou.", subor:"sjl-citame-u.pdf"},
     {typ:"tlac", nadpis:"Píšeme", text:"Písané a a A na opakovanie: obťahovanie podľa šípky, bodky, potom samo, na konci slabiky a slová. Hodí sa k menám Ema, Ela a slovám z dnešného čítania.", poznamka:"A4, čiernobiele. Zhora nadol je pomoc čoraz menšia. Píšte mäkkou ceruzkou.", subor:"sjl-pisanie-a.pdf"}
   ]},
 
@@ -172,7 +173,8 @@ window.KARTY = [
     {typ:"rozhovor", zacni:"„Chobotnica má 8 chápadiel. Keby jej 2 schovala za kameň, koľko by sme videli?“",
      otazky:["Koľko je 4 a 4 spolu? A koľko je 5 a 3?","Ktoré číslo je o 1 menšie ako 8 a ktoré je o 1 väčšie ako 8?","Ježko Bodliak má 8 jabĺk a chce ich rozdeliť dvom veveričkám rovnako. Koľko dostane každá?"],
      preteba:"Osmička je prvé väčšie číslo, ktoré sa dá pekne rozdeliť napoly (4 a 4). Pomáha aj rozklad cez päťku (5 a 3). Riešenie: 8, 8 · 7 a 9 · každá veverička dostane 4 jablká."},
-    {typ:"hadanka", text:"Mám 8 nôh a tkám jemnú sieť v rohu izby. Kto som?", odpoved:"Pavúk 🕷️"}
+    {typ:"hadanka", text:"Mám 8 nôh a tkám jemnú sieť v rohu izby. Kto som?", odpoved:"Pavúk 🕷️"},
+    {typ:"tlac", urovne:3, text:"List na celý týždeň: osmička a deviatka na dominách, vežiach a vo vrecúšku, tabuľka rozkladov 8, porovnávanie a príklady do 9. Výzva: trojička čísel, rovnováha a chyták s deviatimi jablkami.", subor:"mat-osem-8.pdf"}
   ]},
 { id:"sjl-u-ucho-uhorka", datum:"2026-12-07", predmet:"SJL", obr:"👂", pismenka:"AMELIJOSU:spoj", kod:"SJL-PP-2",
   nazov:"Písmeno U: ucho, uhorka, húka sova",

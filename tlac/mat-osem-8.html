@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="sk"><head><meta charset="utf-8"><title>Čísla 8 a 9 – pracovný list na týždeň (3 úrovne)</title>
+<link rel="stylesheet" href="list.css">
+<style>
+  .spolu{display:flex;flex-direction:column;gap:2.5mm}
+  .spolu>div{display:flex;align-items:center;gap:2mm;font-size:24px;font-weight:700}
+  .spolu .pic{width:9.5mm;height:9.5mm;stroke-width:5}
+  .spolu .sk{display:flex;gap:.5mm}
+  .spolu .eq{margin-left:auto;display:flex;align-items:center;gap:1.5mm;white-space:nowrap}
+  .spolu .okno{width:10.5mm;height:10.5mm}
+  .priklady{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm 6mm}
+  .priklady>div{display:flex;align-items:center;gap:1.5mm;font-size:25px;font-weight:700;white-space:nowrap}
+  .priklady .okno{width:11mm;height:11mm}
+  .hadanky{display:flex;flex-direction:column;gap:1.6mm}
+  .hadanky>div{display:flex;align-items:center;gap:4mm;font-size:18px;font-weight:700;border-bottom:1px dotted #bbb;padding-bottom:1.2mm}
+  .hadanky>div:last-child{border:none;padding-bottom:0}
+  .hadanky .tx{flex:1}
+  .bus{display:flex;align-items:center;gap:5mm}
+  .bus .sk{display:flex;gap:.5mm;flex-wrap:wrap;max-width:60mm}
+  .bus .sk .pic{width:9mm;height:9mm}
+  .bus .eq{margin-left:auto;display:flex;align-items:center;gap:1.5mm;font-size:24px;font-weight:700}
+  .bus .eq .okno{width:10.5mm;height:10.5mm}
+  .domina{display:flex;justify-content:space-around;align-items:flex-end}
+  .domina>div{display:flex;flex-direction:column;align-items:center;gap:2mm;font-size:20px;font-weight:700}
+  .domina .okno{width:10.5mm;height:10.5mm}
+  .veze{display:grid;grid-template-columns:1fr 1fr;gap:3mm 6mm}
+  .veze>div{display:flex;align-items:center;gap:3mm;justify-content:center}
+  .veze .okno{width:10.5mm;height:10.5mm}
+  .vrec .pic.vr{width:13mm;height:13mm}
+  .linka89{display:flex;gap:4mm;align-items:center}
+  .linka89 .prazdne{flex:1;height:23mm;border-bottom:1.4px solid #111}
+  .tab8{display:flex;align-items:center;gap:3mm}
+  .tab8 .cel{width:13mm;height:13mm;border:2px solid #111;border-radius:2mm;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700}
+  .tab8 table{border-collapse:collapse}
+  .tab8 td{width:10.5mm;height:10.5mm;border:1.4px solid #111;text-align:center;font-size:21px;font-weight:700}
+  .tab8 td.p{border-style:dashed}
+  .troj{display:flex;align-items:center;gap:6mm}
+  .troj .cisla{display:flex;flex-direction:column;align-items:center;gap:2mm;padding:2.5mm 4mm;border:1.6px solid #111;border-radius:3mm;font-size:24px;font-weight:700}
+  .troj .priklady{flex:1;grid-template-columns:1fr 1fr;gap:3mm 5mm}
+  .troj .priklady>div{font-size:22px}
+  .troj .priklady .okno{width:10mm;height:10mm}
+  .rovn{display:grid;grid-template-columns:1fr 1fr;gap:4mm 8mm}
+  .rovn>div{display:flex;align-items:center;gap:1.5mm;font-size:24px;font-weight:700;white-space:nowrap}
+  .rovn .okno{width:11mm;height:11mm}
+  .chytak{display:flex;flex-direction:column;gap:3mm;font-size:19px;font-weight:700}
+  .chytak .r{display:flex;align-items:center;gap:3mm}
+  .chytak .an{display:flex;gap:2mm;font-size:15px}
+  .chytak .an span{border:1.4px solid #111;border-radius:99px;padding:.3mm 3mm}
+  .chytak .okno{width:10.5mm;height:10.5mm}
+</style></head>
+<body>
+
+<!-- =================================================================== -->
+<!-- ÚROVEŇ 1 – ĽAHŠIE                                                     -->
+<!-- =================================================================== -->
+<div class="list" data-uroven="1">
+  <header class="hlava" data-predmet="Matematika">Osmička a deviatka</header>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">1</span><span>Dokresli bodky na prázdnu polovicu domina, aby bolo spolu 8. Napíš, koľko bodiek si dokreslil.</span></div>
+    <div class="plocha domina">
+      <div><i domino="5 -"></i><span class="okno"></span></div>
+      <div><i domino="4 -"></i><span class="okno"></span></div>
+      <div><i domino="6 -"></i><span class="okno"></span></div>
+      <div><i domino="2 -"></i><span class="okno"></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">2</span><span>Každá veža má mať 9 kociek. Koľko kociek chýba? Napíš.</span></div>
+    <div class="plocha veze">
+      <div><i veza="5" n="9" class="lezi"></i><span class="okno"></span></div>
+      <div><i veza="7" n="9" class="lezi"></i><span class="okno"></span></div>
+      <div><i veza="3" n="9" class="lezi"></i><span class="okno"></span></div>
+      <div><i veza="8" n="9" class="lezi"></i><span class="okno"></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">3</span><span>Spolu je vždy 8 orieškov. Niektoré sa skryli do vrecúška. Koľko orieškov je vo vrecúšku?</span></div>
+    <div class="plocha spolu vrec">
+      <div><span class="sk"><i o="oriesok" n="5"></i></span>+<i o="vrecusko" class="vr"></i><span class="eq">5 + <span class="okno"></span> = 8</span></div>
+      <div><span class="sk"><i o="oriesok" n="6"></i></span>+<i o="vrecusko" class="vr"></i><span class="eq">6 + <span class="okno"></span> = 8</span></div>
+      <div><span class="sk"><i o="oriesok" n="3"></i></span>+<i o="vrecusko" class="vr"></i><span class="eq">3 + <span class="okno"></span> = 8</span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">4</span><span>Obťahuj osmičky a deviatky. Potom napíš osmičky a deviatky sama alebo sám.</span></div>
+    <div class="plocha linka89"><i obtiahni="8" w="60"></i><i obtiahni="8" w="60"></i><span class="prazdne"></span><i obtiahni="9" w="56"></i><i obtiahni="9" w="56"></i><span class="prazdne"></span></div>
+  </section>
+
+  <footer class="pata">
+    <div class="rodic"><b>Pre rodiča:</b> List spája čísla 8 a 9 na celý týždeň, netreba ho urobiť naraz. Pri dopočítavaní môže dieťa rátať po jednom na prstoch alebo s gombíkmi na stole.
+      <b>Riešenie:</b> 1 – 3, 4, 2, 6 · 2 – 4, 2, 6, 1 · 3 – 3, 2, 5.
+      <span class="std">MAT-CO-4 · ŠVP MAT, Čísla a operácie s číslami: „modelovanie a využívanie rôznych rozkladov čísel“</span></div>
+    <div class="darilo"></div>
+  </footer>
+</div>
+
+<!-- =================================================================== -->
+<!-- ÚROVEŇ 2 – BEŽNÉ                                                      -->
+<!-- =================================================================== -->
+<div class="list" data-uroven="2">
+  <header class="hlava" data-predmet="Matematika">Rozklad 8 a počítanie do 9</header>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">1</span><span>Rozlož číslo 8 na dve časti. Hore a dole je spolu vždy 8. Dopíš prázdne políčka.</span></div>
+    <div class="plocha tab8">
+      <span class="cel">8</span>
+      <table><tr><td>0</td><td>1</td><td class="p"></td><td>3</td><td>4</td><td class="p"></td><td>6</td><td class="p"></td><td>8</td></tr><tr><td class="p"></td><td class="p"></td><td>6</td><td class="p"></td><td class="p"></td><td>3</td><td class="p"></td><td>1</td><td class="p"></td></tr></table>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">2</span><span>Dopíš číslo do okienka.</span></div>
+    <div class="plocha priklady">
+      <div>5 + <span class="okno"></span> = 8</div>
+      <div><span class="okno"></span> + 4 = 9</div>
+      <div>9 − <span class="okno"></span> = 6</div>
+      <div>4 + 4 = <span class="okno"></span></div>
+      <div>9 − 2 = <span class="okno"></span></div>
+      <div>6 + <span class="okno"></span> = 9</div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">3</span><span>Porovnaj. Napíš znak &lt;, &gt; alebo =.</span></div>
+    <div class="plocha priklady">
+      <div>5 + 3 <span class="okno"></span> 9</div>
+      <div>9 − 1 <span class="okno"></span> 8</div>
+      <div>4 + 5 <span class="okno"></span> 8</div>
+      <div>8 − 3 <span class="okno"></span> 6</div>
+      <div>2 + 7 <span class="okno"></span> 9</div>
+      <div>9 − 4 <span class="okno"></span> 4</div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">4</span><span>Veverička našla 5 orieškov pod stromom a 4 oriešky pri plote. Koľko orieškov má spolu? Napíš príklad.</span></div>
+    <div class="plocha bus">
+      <i o="vevericka" class="l"></i><span class="sk"><i o="oriesok" n="9"></i></span>
+      <span class="eq"><span class="okno"></span> + <span class="okno"></span> = <span class="okno"></span></span>
+    </div>
+  </section>
+
+  <footer class="pata">
+    <div class="rodic"><b>Pre rodiča:</b> List patrí k celému týždňu, stačia jedna alebo dve úlohy denne. V úlohe 1 sú všetky rozklady osmičky; keď horné číslo rastie o 1, dolné klesá o 1. Pri porovnávaní najprv vypočítajte ľavú stranu.
+      <b>Riešenie:</b> 1 – dole 8, 7, hore 2, dole 5, 4, hore 5, dole 2, hore 7, dole 0 · 2 – 3, 5, 3, 8, 7, 3 · 3 – &lt;, =, &gt;, &lt;, =, &gt; · 4 – 5 + 4 = 9.
+      <span class="std">MAT-CO-4 · ŠVP MAT, Čísla a operácie s číslami: „modelovanie a využívanie rôznych rozkladov čísel“</span></div>
+    <div class="darilo"></div>
+  </footer>
+</div>
+
+<!-- =================================================================== -->
+<!-- ÚROVEŇ 3 – VÝZVA                                                      -->
+<!-- =================================================================== -->
+<div class="list" data-uroven="3">
+  <header class="hlava" data-predmet="Matematika">Trojičky a chytáky do 9</header>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">1</span><span>Trojička čísel 4, 5 a 9. Napíš z nich dva príklady na plus a dva na mínus.</span></div>
+    <div class="plocha troj">
+      <div class="cisla"><span>9</span><span>4 · 5</span></div>
+      <div class="priklady">
+        <div><span class="okno"></span> + <span class="okno"></span> = <span class="okno"></span></div>
+        <div><span class="okno"></span> + <span class="okno"></span> = <span class="okno"></span></div>
+        <div><span class="okno"></span> − <span class="okno"></span> = <span class="okno"></span></div>
+        <div><span class="okno"></span> − <span class="okno"></span> = <span class="okno"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">2</span><span>Myslím si číslo. Uhádneš ho?</span></div>
+    <div class="plocha hadanky">
+      <div><span class="tx">Keď k nemu pridám 3, mám 8.</span><span class="okno"></span></div>
+      <div><span class="tx">Keď od neho uberiem 2, mám 7.</span><span class="okno"></span></div>
+      <div><span class="tx">Keď ho pridám k nemu samému, mám 8.</span><span class="okno"></span></div>
+      <div><span class="tx">Je o 1 väčšie ako 9.</span><span class="okno"></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">3</span><span>Rovnováha: na oboch stranách musí byť spolu rovnako. Dopíš číslo.</span></div>
+    <div class="plocha rovn">
+      <div>5 + 3 = 6 + <span class="okno"></span></div>
+      <div>4 + 5 = <span class="okno"></span> + 3</div>
+      <div>8 − 2 = 3 + <span class="okno"></span></div>
+      <div>9 − 4 = 2 + <span class="okno"></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">4</span><span>Chyták: ježko Bodliak má 9 jabĺk a chce ich rozdeliť dvom veveričkám úplne rovnako bez krájania. Dá sa to?</span></div>
+    <div class="plocha chytak">
+      <div class="r">Zakrúžkuj: <span class="an"><span>áno</span><span>nie</span></span></div>
+      <div class="r">Ak 1 jablko ostane ježkovi, každá veverička dostane: <span class="okno"></span></div>
+    </div>
+  </section>
+
+  <footer class="pata">
+    <div class="rodic"><b>Pre rodiča:</b> Výzva rozvíja pochopenie vzťahu medzi sčítaním a odčítaním (trojička čísel) a rovnosťou. V úlohe 4 dieťa objaví, že 9 sa nedá rozdeliť napoly bez zvyšku (príprava na nepárne čísla). Posledná hádanka ide o krok ďalej, k číslu 10.
+      <b>Riešenie:</b> 1 – 4 + 5 = 9, 5 + 4 = 9, 9 − 4 = 5, 9 − 5 = 4 · 2 – 5, 9, 4, 10 · 3 – 2, 6, 3, 3 · 4 – nie, 4.
+      <span class="std">MAT-CO-3 · ŠVP MAT, Čísla a operácie s číslami: „znalosť a používanie statických a dynamických modelov sčítania a odčítania“</span></div>
+    <div class="darilo"></div>
+  </footer>
+</div>
+
+<script src="obrazky.js"></script><script src="nastroje.js"></script>
+</body></html>

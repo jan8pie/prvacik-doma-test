@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="sk"><head><meta charset="utf-8"><title>Čítame s U – pracovný list na týždeň (3 úrovne)</title>
+<link rel="stylesheet" href="list.css">
+<style>
+  .kresby{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+  .kresby>div{display:flex;flex-direction:column;align-items:center;gap:2mm;font-size:27px;font-weight:700}
+  .kresby .kresli{width:100%;height:30mm}
+  .spoj{display:grid;grid-template-columns:1fr 1fr;gap:2mm 30mm;align-items:center}
+  .spoj>div{display:flex;align-items:center;gap:3mm;font-size:22px;font-weight:700}
+  .spoj>div.pr{flex-direction:row-reverse}
+  .spoj .bod{width:3.6mm;height:3.6mm;border-radius:50%;background:#111;flex:none}
+  .spoj .pic{width:13mm;height:13mm}
+  .pis{border-bottom:1.2px solid #111}
+  .zmen{display:grid;grid-template-columns:1fr 1fr;gap:3mm 8mm}
+  .zmen>div{display:flex;align-items:center;gap:2mm;font-size:23px;font-weight:700;min-width:0}
+  .zmen .sip{font-size:15px;font-weight:400;color:#444;white-space:nowrap}
+  .zmen .pis{flex:1;min-width:0;height:10mm}
+  .slov{display:flex;gap:2.5mm;justify-content:center;flex-wrap:wrap;margin-bottom:2mm}
+  .slov span{padding:0 3mm;height:10.5mm;border:1.4px solid #111;border-radius:2.5mm;font-size:21px;font-weight:700;display:flex;align-items:center}
+  .dopln{display:grid;grid-template-columns:1fr 1fr;gap:3mm 10mm}
+  .dopln>div{display:flex;align-items:flex-end;gap:1.5mm;font-size:22px;font-weight:700}
+  .dopln .pis{min-width:11mm;width:11mm;height:9mm}
+  .dopln .moz{display:flex;gap:3mm;justify-content:center;font-size:21px;font-weight:700;grid-column:1/3}
+  .dopln .moz span{border:1.4px solid #111;border-radius:2.5mm;padding:0 3.5mm}
+  .vety .pis{display:block;width:100%;height:10.5mm;min-width:0}
+  .kde{display:grid;grid-template-columns:repeat(6,1fr);gap:2mm}
+  .kde>div{display:flex;flex-direction:column;align-items:center;gap:2mm}
+  .kde .pic{width:17mm;height:17mm}
+  .kde .pas{display:flex;gap:1.2mm;align-items:center}
+  .kde .pas span{width:6mm;height:6mm;border:1.4px solid #111;border-radius:1mm}
+  .medz{display:grid;grid-template-columns:1fr 1fr;gap:4mm 10mm}
+  .medz>div{display:flex;align-items:flex-end;gap:.8mm;font-size:26px;font-weight:700}
+  .medz .pis{width:9mm;min-width:9mm;flex:none;height:9mm}
+  .medz .pic{width:11mm;height:11mm;margin-right:3mm}
+  .slr{display:grid;grid-template-columns:1fr 1fr;gap:3mm 10mm}
+  .slr>div{display:flex;align-items:center;gap:2.5mm;font-size:24px;font-weight:700}
+  .slr b{min-width:26mm}
+  .najdi{font-size:25px;font-weight:700;line-height:1.7;letter-spacing:.4px;text-align:center}
+  .najdi .koniec{display:flex;justify-content:center;align-items:center;gap:3mm;font-size:17px;font-weight:400;margin-top:1mm}
+  .najdi .okno{width:11mm;height:11mm}
+  .prehad{display:grid;grid-template-columns:1fr 1fr;gap:3mm 8mm}
+  .prehad>div{display:flex;align-items:center;gap:2mm;min-width:0}
+  .prehad .kus{display:flex;gap:1mm}
+  .prehad .kus span{width:8.5mm;height:9.5mm;border:1.4px solid #111;border-radius:1.5mm;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700}
+  .prehad .pis{flex:1;min-width:0;height:9.5mm}
+  .hlupe{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm 6mm}
+  .hlupe>div{font-size:22px;font-weight:700;border:1px solid #bbb;border-radius:3mm;padding:2mm 3mm;text-align:center}
+</style></head>
+<body>
+
+<!-- =================================================================== -->
+<!-- ÚROVEŇ 1 – ĽAHŠIE                                                     -->
+<!-- =================================================================== -->
+<div class="list" data-uroven="1">
+  <header class="hlava" data-predmet="Slovenský jazyk">Kde počuješ U?</header>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">1</span><span>Povedz nahlas, čo je na obrázku. Kde počuješ U (alebo Ú)? Urob krížik do prvého okienka (začiatok), stredného (stred) alebo posledného (koniec).</span></div>
+    <div class="plocha kde">
+      <div><i o="ucho"></i><span class="pas"><span></span><span></span><span></span></span></div>
+      <div><i o="bubon"></i><span class="pas"><span></span><span></span><span></span></span></div>
+      <div><i o="iglu"></i><span class="pas"><span></span><span></span><span></span></span></div>
+      <div><i o="ruka"></i><span class="pas"><span></span><span></span><span></span></span></div>
+      <div><i o="kluce"></i><span class="pas"><span></span><span></span><span></span></span></div>
+      <div><i o="mamut"></i><span class="pas"><span></span><span></span><span></span></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">2</span><span>Prečítaj slabiky nahlas. Spoj rovnaké slabiky čiarou.</span></div>
+    <div class="plocha spoj">
+      <div><span>mu</span><span class="bod"></span></div><div class="pr"><span>su</span><span class="bod"></span></div>
+      <div><span>lu</span><span class="bod"></span></div><div class="pr"><span>mu</span><span class="bod"></span></div>
+      <div><span>su</span><span class="bod"></span></div><div class="pr"><span>sú</span><span class="bod"></span></div>
+      <div><span>sú</span><span class="bod"></span></div><div class="pr"><span>lu</span><span class="bod"></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">3</span><span>Prečítaj slovo. Spoj ho s obrázkom, o kom alebo o čom hovorí.</span></div>
+    <div class="plocha spoj">
+      <div><span>mamu</span><span class="bod"></span></div><div class="pr"><i o="misa"></i><span class="bod"></span></div>
+      <div><span>lamu</span><span class="bod"></span></div><div class="pr"><i o="osa"></i><span class="bod"></span></div>
+      <div><span>misu</span><span class="bod"></span></div><div class="pr"><i o="mama"></i><span class="bod"></span></div>
+      <div><span>osu</span><span class="bod"></span></div><div class="pr"><i o="lama"></i><span class="bod"></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">4</span><span>V slovách chýba písmeno U. Dopíš ho a slovo prečítaj.</span></div>
+    <div class="plocha medz">
+      <div><i o="mama"></i>mam<span class="pis"></span></div>
+      <div><i o="lama"></i>lam<span class="pis"></span></div>
+      <div><i o="misa"></i>mis<span class="pis"></span></div>
+      <div>sil<span class="pis"></span></div>
+    </div>
+  </section>
+
+  <footer class="pata">
+    <div class="rodic"><b>Pre rodiča:</b> List patrí k celému týždňu, netreba ho urobiť naraz. V úlohe 1 sa nič nečíta: obrázky sú ucho, bubon, iglu, ruka, kľúče a mamut. Slovo vyslovte pomaly. Ostatné úlohy dieťa číta samo a nahlas.
+      <b>Riešenie:</b> 1 – začiatok: ucho; stred: bubon, ruka, kľúče, mamut; koniec: iglu · 3 – mamu → mama, lamu → lama, misu → misa, osu → osa · 4 – mamu, lamu, misu, silu.
+      <span class="std">SJL-RV-1 · ŠVP SJL, Elementárne čítanie: „čítanie slabík, slov, viet a krátkych textov s postupne sa zvyšujúcou náročnosťou“</span></div>
+    <div class="darilo"></div>
+  </footer>
+</div>
+
+<!-- =================================================================== -->
+<!-- ÚROVEŇ 2 – BEŽNÉ                                                      -->
+<!-- =================================================================== -->
+<div class="list" data-uroven="2">
+  <header class="hlava" data-predmet="Slovenský jazyk">Čítame slová a vety s U</header>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">1</span><span>Ktoré písmeno chýba? Dopíš u alebo o. Potom vetu prečítaj.</span></div>
+    <div class="plocha dopln">
+      <div class="moz"><span>u</span><span>o</span></div>
+      <div>Ema má malú lam<span class="pis"></span>.</div>
+      <div>Samo má mis<span class="pis"></span>.</div>
+      <div>Mama má m<span class="pis"></span>je jojo.</div>
+      <div>Emil má sil<span class="pis"></span>.</div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">2</span><span>Prečítaj slovo a vytlieskaj ho. Vyfarbi toľko krúžkov, koľko má slabík.</span></div>
+    <div class="plocha slr">
+      <div><b>sú</b><span class="kruzok"></span><span class="kruzok"></span><span class="kruzok"></span></div>
+      <div><b>mamu</b><span class="kruzok"></span><span class="kruzok"></span><span class="kruzok"></span></div>
+      <div><b>misu</b><span class="kruzok"></span><span class="kruzok"></span><span class="kruzok"></span></div>
+      <div><b>usmeje</b><span class="kruzok"></span><span class="kruzok"></span><span class="kruzok"></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">3</span><span>Prečítaj a nakresli.</span></div>
+    <div class="plocha kresby">
+      <div><span class="kresli"></span>Ema má malú lamu.</div>
+      <div><span class="kresli"></span>Samo má misu.</div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">4</span><span>Prečítaj vety. Zakrúžkuj každé u aj ú. Koľko ich je spolu?</span></div>
+    <div class="plocha najdi">
+      Ema má malú lamu. Samo má misu. Mama a Ela sú milé.
+      <div class="koniec">Počet u a ú: <span class="okno"></span></div>
+    </div>
+  </section>
+
+  <footer class="pata">
+    <div class="rodic"><b>Pre rodiča:</b> List patrí k celému týždňu, stačia jedna alebo dve úlohy denne. Dieťa číta samo a nahlas. V úlohe 2 pomáha tlieskať po slabikách (u – sme – je = 3).
+      <b>Riešenie:</b> 1 – lamu, misu, moje, silu · 2 – sú 1, mamu 2, misu 2, usmeje 3 · 4 – 4 (malú, lamu, misu, sú).
+      <span class="std">SJL-RV-1 · ŠVP SJL, Elementárne čítanie: „čítanie slabík, slov, viet a krátkych textov s postupne sa zvyšujúcou náročnosťou“</span></div>
+    <div class="darilo"></div>
+  </footer>
+</div>
+
+<!-- =================================================================== -->
+<!-- ÚROVEŇ 3 – VÝZVA                                                      -->
+<!-- =================================================================== -->
+<div class="list" data-uroven="3">
+  <header class="hlava" data-predmet="Slovenský jazyk">Čarovné U a chytáky</header>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">1</span><span>Čarovné U: vymeň posledné písmeno za u (alebo ú). Napíš nové slovo a prečítaj ho.</span></div>
+    <div class="plocha zmen">
+      <div>mama <span class="sip">→ u</span><span class="pis"></span></div>
+      <div>lama <span class="sip">→ u</span><span class="pis"></span></div>
+      <div>misa <span class="sip">→ u</span><span class="pis"></span></div>
+      <div>malá <span class="sip">→ ú</span><span class="pis"></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">2</span><span>Písmená sa poprehadzovali. Poskladaj slovo a napíš ho.</span></div>
+    <div class="plocha prehad">
+      <div><span class="kus"><span>u</span><span>m</span><span>a</span><span>m</span></span><span class="pis"></span></div>
+      <div><span class="kus"><span>u</span><span>l</span><span>a</span><span>m</span></span><span class="pis"></span></div>
+      <div><span class="kus"><span>i</span><span>s</span><span>u</span><span>m</span></span><span class="pis"></span></div>
+      <div><span class="kus"><span>l</span><span>i</span><span>u</span><span>s</span></span><span class="pis"></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">3</span><span>Nájdi všetky spôsoby: zlož z písmen čo najviac slov. Každé písmeno smieš v slove použiť najviac raz.</span></div>
+    <div class="plocha vety">
+      <div class="slov"><span>M</span><span>I</span><span>S</span><span>U</span><span>L</span><span>A</span></div>
+      <span class="pis"></span><span class="pis"></span>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">4</span><span>Chyták: dve vety sú hlúposť. Prečítaj ich a prečiarkni. Povedz, prečo sú hlúpe.</span></div>
+    <div class="plocha hlupe">
+      <div>Ema má malú lamu.</div>
+      <div>Misa má mamu.</div>
+      <div>Emil má silu.</div>
+      <div>Lama solí misu.</div>
+    </div>
+  </section>
+
+  <footer class="pata">
+    <div class="rodic"><b>Pre rodiča:</b> Výzva je pre deti, ktoré už čítajú slová plynulo. V úlohe 3 platí každé skutočné slovo (stačia 3 – 4); dieťa si písmená môže napísať na papieriky a prekladať ich.
+      <b>Riešenie:</b> 1 – mamu, lamu, misu, malú · 2 – mamu, lamu, misu, silu · 3 – napr. misu, lamu, silu, misa, lama, sila, sami, mal · 4 – hlúposť je Misa má mamu a Lama solí misu.
+      <span class="std">SJL-RV-1 · ŠVP SJL, Elementárne čítanie: „čítanie slabík, slov, viet a krátkych textov s postupne sa zvyšujúcou náročnosťou“</span></div>
+    <div class="darilo"></div>
+  </footer>
+</div>
+
+<script src="obrazky.js"></script><script src="nastroje.js"></script>
+</body></html>
