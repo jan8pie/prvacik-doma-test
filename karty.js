@@ -40,6 +40,166 @@ window.KARTY = [
    ========================================================= */
 
 /* =========================================================
+   TÝŽDEŇ 14. – 20. 12. 2026
+   Jan 9. 12.: SJL nové písmeno V, v; MAT upevňujeme 8 a 9 (10 ešte nezačali);
+   ANJ dokončujeme lekciu 3 (čísla 7 – 9 a zvieratá dog, cat, rabbit, bird, goat).
+   V piatok opakovanie ANJ (u3+), v sobotu zimná príroda (ihličnany a krátky deň).
+   ========================================================= */
+
+/* ---------- 19. 12. 2026 (sobota, víkendová rodinná karta) ---------- */
+{ id:"cap-ihlicnany-a-kratky-den", datum:"2026-12-19", predmet:"CAP", obr:"🌲", kod:"CAP-OR-1",
+  nazov:"Víkendová vychádzka: ktoré stromy v zime nespia a prečo je skoro tma?",
+  uvod:"Posledný víkend pred Vianocami prináša najkratšie dni v roku. Na prechádzke spolu preskúmate, prečo sú jedličky a borovice stále zelené, kým iné stromy sú holé, a kedy sa dnes rozsvietia prvé lampy.",
+  meta:["celá rodina","prechádzka","teplé oblečenie, lupa ak máte"],
+  stdn:"ŠVP Človek a príroda, cieľ 1: „Pozorovať prírodniny a javy vo svojom okolí a opísať ich vlastnými slovami.“",
+  bloky:[
+    {typ:"rozhovor", zacni:"„Všimol si si, že keď ideme poobede domov, je už skoro tma? A pozri na stromy — niektoré sú holé, ale iné stále zelené.“",
+     otazky:["Čo má na konárikoch smrek alebo borovica namiesto širokých listov? Aké je ihličie na dotyk a ako vonia?","Porovnaj holý listnatý strom a zelený ihličnatý strom: v čom sú rovnaké a v čom iné?","Prečo sa vianočný stromček zdobí práve z ihličnatého stromu, a nie napríklad z jablone?"],
+     preteba:"Okolo 21. decembra máme najkratší deň a najdlhšiu noc v roku — od Vianoc sa dni začnú pomaličky predlžovať. Ihličie sú vlastne úzke pevné listy s voskovým povrchom, ktorým neprekáža mráz, preto ich strom na zimu nezhodí (okrem smrekovca opadavého)."},
+    {typ:"spolu", text:"Zimní detektívi vonku: nájdite na prechádzke jeden listnatý strom a jeden ihličnatý strom. Opatrne sa dotknite kôry aj ihličia (netrhajte konáriky, pozrite aj šišky pod stromom — sú otvorené, alebo zatvorené?). Pozrite sa na hodinky, o koľkej sa rozsvietili pouličné lampy alebo svetielka v oknách. Ak nájdete spadnutú šišku, vezmite ju domov do tepla a pozorujte, čo urobia jej šupiny, keď vyschne."},
+    {typ:"hadanka", text:"V lete aj v zime nosím zelený kabát z malých ihličiek a rastú na mne šišky. Čo som?", odpoved:"Ihličnatý strom (smrek, jedľa alebo borovica) 🌲"}
+  ]},
+
+/* ---------- 18. 12. 2026 (piatok, opakovanie) ---------- */
+{ id:"anj-co-uz-viem-u3", datum:"2026-12-18", predmet:"ANJ", obr:"🌟", kod:"ANJ-RE-2", slovnik:"u3+",
+  nazov:"Čo už viem z angličtiny: škola, farby a farma",
+  uvod:"Piatkové opakovanie všetkého, čo už z angličtiny vieme: školská taška a farby spred mesiaca aj zvieratká a čísla do 9 z posledných týždňov. Krátke počúvanie, dve hádanky a spoločný rozhovor.",
+  meta:["spolu s rodičom","5 minút","tablet so zvukom"],
+  stdn:"ŠVP ANJ, Počúvanie s porozumením: „Rozoznať bežné, známe slová za predpokladu, že sú vyslovené zreteľne a pomaly v známom kontexte.“",
+  bloky:[
+    {typ:"pocuvanie", text:"Rozumieš všetkým vetám? Vypočuj si, zopakuj a povedz po slovensky, čo znamenajú.",
+     slova:[["🎒","A green bag."],["✏️","Three red pencils."],["📕","Open your book."],["🐄","Seven cows."],["🐑","Eight white sheep."],["🐶","Nine brown dogs."]]},
+    {typ:"hadanka", text:"It is in your school bag. You write and draw with it. What is it?", napoveda:"Je v tvojej školskej taške. Píšeš a kreslíš ňou. Čo je to?", odpoved:"A pencil (or a crayon) – ceruzka ✏️"},
+    {typ:"hadanka", text:"Five red books and four blue books. How many books?", napoveda:"Päť červených kníh a štyri modré knihy. Koľko je spolu kníh?", odpoved:"Nine books – deväť kníh 📚"},
+    {typ:"rozhovor", zacni:"„Pozri, koľko anglických slovíčok už poznáš: pozdravy, školské veci, farby, čísla do 9 aj celú farmu!“",
+     otazky:["Ktoré anglické zvieratko alebo farbu máš najradšej? Povedz ho po anglicky.","Vieš napočítať po anglicky od one až po nine?","Otvor Obrázkový slovník od začiatku (tlačidlo nižšie) a vyber tri slovíčka, na ktorých vyskúšaš mňa."],
+     preteba:"Tlačidlo nižšie otvorí Obrázkový slovník pre lekcie Úvod až 3 naraz. Nechajte dieťa byť učiteľom — deti milujú, keď môžu z angličtiny vyskúšať rodiča."}
+  ]},
+
+/* ---------- 17. 12. 2026 (štvrtok) ---------- */
+{ id:"anj-animal-sounds-u3", datum:"2026-12-17", predmet:"ANJ", obr:"🐐", kod:"ANJ-IN-1", slovnik:"u3",
+  nazov:"What is it? It's a brown dog!",
+  uvod:"Krátky anglický rozhovor zo sveta zvieratiek: „What is it? It's a goat!“ Dieťa najprv počúva otázky a odpovede na tablete a potom háda zvieratká podľa pohybu alebo zvuku.",
+  meta:["spolu s rodičom","5 minút","tablet so zvukom"],
+  stdn:"ŠVP ANJ, Ústny prejav: „Zrozumiteľne vysloviť jednotlivé hlásky a obmedzený počet naučených slov a slovných spojení.“",
+  bloky:[
+    {typ:"pocuvanie", text:"Vypočuj si otázku a odpoveď, potom odpoveď zopakuj nahlas.",
+     slova:[["🐐","What is it? It's a goat."],["🐶","What is it? It's a brown dog."],["🐱","What is it? It's a black cat."],["🐰","What is it? It's a white rabbit."],["🐦","What is it? It's a small bird."],["🐴","What is it? It's a big horse."]]},
+    {typ:"spolu", text:"Hádaj, kým som: jeden z vás predvedie zvieratko z tretej lekcie pohybom alebo zvukom (psík, mačka, koza, zajko, vtáčik, kôň, kačka) a opýta sa: „What is it?“ Druhý odpovie celou krátkou vetou: „It's a dog!“ alebo aj s farbou: „It's a white rabbit!“ Striedajte sa."},
+    {typ:"hadanka", text:"I am black. I like milk and I catch mice. What is it?", napoveda:"Som čierna. Mám rada mlieko a chytám myši. Čo je to?", odpoved:"It's a cat – mačka 🐱"}
+  ]},
+
+{ id:"mat-susedia-8-9", datum:"2026-12-17", predmet:"MAT", obr:"👣", kod:"MAT-CO-2",
+  nazov:"Do vrecka: susedia čísel a rýchly vláčik do 9",
+  uvod:"Dvojminútová hra bez pomôcok do auta alebo do čakárne. Kto býva hneď pred deviatkou? Ktoré číslo je medzi 6 a 8? A pre zvedavých krátky ústny vláčik počítania s tromi zastávkami.",
+  meta:["spolu s rodičom","2 minúty","nič"],
+  stdn:"ŠVP MAT, Čísla a operácie s číslami: „aplikovanie metód porovnávania – väčší, menší, rovný, najväčší, najmenší“",
+  bloky:[
+    {typ:"rozhovor", zacni:"„Každé číslo má dvoch susedov — jedného menšieho a jedného väčšieho. Kto sú susedia čísla 7?“",
+     otazky:["Ktoré číslo stojí hneď pred 9? A ktoré je medzi 7 a 9?","Povedz čísla od 9 po 0 pospiatky ako odpočítavanie rakety.","Sleduj vláčik v hlave: nastúpilo 5 detí, potom ešte 4, a 3 vystúpili. Koľko detí sa vezie?"],
+     preteba:"Počítanie pospiatky (9, 8, 7…) veľmi pomáha pri odčítaní. Pri ústnom vláčiku hovorte pomaly, nech si dieťa stihne priebežný výsledok (9) podržať v hlave. Riešenie: susedia 7 sú 6 a 8 · pred 9 je 8, medzi 7 a 9 je 8 · vo vláčiku ostalo 6 detí."},
+    {typ:"spolu", text:"Hra na výťah: predstavte si dom s poschodiami od 0 (prízemie) po 9. Rodič je výťahár: „Sme na 4. poschodí a ideme o 5 poschodí hore — kde vystúpime? (Na 9.) Teraz ideme o 2 poschodia dole — kde sme? (Na 7.)“ Potom hlási poschodia dieťa."},
+    {typ:"hadanka", text:"Som číslo väčšie ako 7 a menšie ako deväť. Ktoré číslo som?", odpoved:"8"}
+  ]},
+
+/* ---------- 16. 12. 2026 (streda) ---------- */
+{ id:"mat-rozklad-9", datum:"2026-12-16", predmet:"MAT", obr:"🧮", kod:"MAT-CO-4",
+  nazov:"Deviatka na dva taniere: rozklad a trojičky do 9",
+  uvod:"Ako sa dá rozdeliť 9 orieškov na dva taniere? Dieťa trénuje rozklad deviatky na tablete, doma skladá zo štyroch príkladov celú rodinku (3 + 6, 6 + 3, 9 − 3, 9 − 6) a porovnáva, kde je viac.",
+  meta:["dieťa samo aj s rodičom","8 minút","tablet, 9 orieškov alebo gombíkov, 2 tanieriky"],
+  stdn:"ŠVP MAT, Čísla a operácie s číslami: „modelovanie a využívanie rôznych rozkladov čísel“",
+  bloky:[
+    {typ:"aktivita", text:"Rozlož číslo na dve časti. Koľko kociek chýba?",
+     hra:{druh:"rozklad", urovne:[["●","Ľahšie",7],["●●","Bežné",9],["●●●","Výzva",10]], predvolena:1, kol:4}},
+    {typ:"spolu", text:"Štyri príklady z jednej trojičky: rozdeľte 9 orieškov na dva tanieriky, napríklad 6 a 3. Dieťa z tých istých tanierikov povie dva príklady na plus (6 + 3 = 9, 3 + 6 = 9) a potom zakryje raz jeden, raz druhý tanierik a povie dva príklady na mínus (9 − 3 = 6, 9 − 6 = 3). Skúste to aj s rozdelením 7 a 2 alebo 5 a 4."},
+    {typ:"rozhovor", zacni:"„Na jednom tanieri je 7 jahôd a spolu na oboch je 9. Koľko je na druhom tanieri?“",
+     otazky:["Povedz tri rôzne spôsoby, ako rozdeliť 9 na dve kôpky.","Čo je viac: 5 + 3, alebo 9 − 2? Povedz, ako si na to prišiel.","Dá sa 9 rozdeliť na dve úplne rovnaké kôpky bez zvyšku? A číslo 8?"],
+     preteba:"Dieťa si pri porovnávaní 8 a 9 prakticky všimne, že 8 ide rozdeliť napoly (4 a 4), kým pri 9 vždy 1 kúsok zvýši (4 a 5). Pojmy párne a nepárne ešte učiť netreba, stačí skúsenosť. Riešenie: napr. 1 a 8, 2 a 7, 3 a 6, 4 a 5 · viac je 5 + 3 (8 > 7) · 9 nie, 8 áno."},
+    {typ:"hadanka", text:"Mám dve kôpky gombíkov, spolu ich je deväť. Na jednej kôpke je o 1 gombík viac ako na druhej. Koľko gombíkov je na každej kôpke?", odpoved:"5 a 4 (5 + 4 = 9)"}
+  ]},
+
+{ id:"sjl-citame-v", datum:"2026-12-16", predmet:"SJL", obr:"🦉", pismenka:"AMELIJOSUV:postav", kod:"SJL-RV-1",
+  nazov:"Čítame slová a vety s V: V lese je sivá sova",
+  uvod:"S písmenom V pribudli krásne nové slová: sova, lev, slovo, volá aj trojslabičné veselá. Dieťa samo číta slová a vety, kontroluje sa hlasom a zahrá si živé čítanie s pohybom. K tomu týždenný list.",
+  meta:["dieťa samo aj s rodičom","5 minút","tablet so zvukom, papieriky a ceruzka"],
+  stdn:"ŠVP SJL, Elementárne čítanie: „čítanie slabík, slov, viet a krátkych textov s postupne sa zvyšujúcou náročnosťou“",
+  bloky:[
+    {typ:"pocuvanie", citanie:true, jazyk:"sk-SK", text:"Najprv prečítaj nahlas. Potom ťukni na kartičku a skontroluj sa.",
+     slova:[["","lev"],["","slovo"],["","sivá"],["","veselá"],["","Lev má silu."],["","Eva volá mamu."],["","Mama je veselá."],["","V lese je sivá sova."]]},
+    {typ:"hadanka", text:"Kde je sivá sova z dnešného čítania?", odpoved:"V lese 🌲🦉"},
+    {typ:"spolu", text:"Prečítaj a predveď: napíšte na štyri papieriky veľkými tlačenými písmenami krátke vety: EVA MÁVA, SOVA LOVÍ, LEV MÁ SILU, MAMA VOLÁ EMU. Dieťa si vytiahne papierik, potichu si vetu prečíta a bez slov ju predvedie ako pantomímu. Rodič háda, čo bolo na papieriku. Potom môžete skladať slová v Písmenkových kockách (tlačidlo nižšie)."},
+    {typ:"rozhovor", zacni:"„Všimol si si malé slovíčko V na začiatku vety V lese je sivá sova? Píšeme ho samo, ale čítame ho spolu s ďalším slovom.“",
+     otazky:["Kto volal mamu v našom čítaní? A aká bola mama?","Koľko slabík má slovo veselá? Ktorá slabika je dlhá?","Vymysli vetu, v ktorej bude sova aj lev."],
+     preteba:"Predložku v čítame plynulo so slovom za ňou, akoby tvorili jeden celok: [vlese], nie „vé… lese“. Slovo ve-se-lá má 3 slabiky a dlhá je posledná (lá)."},
+    {typ:"tlac", urovne:3, text:"List na celý týždeň: kde počuješ V, rovnaké slabiky, slová k obrázkom a vety s V. Výzva: prehádzané písmená a vety, skladanie slov a chyták s hlúpou vetou.", subor:"sjl-citame-v.pdf"},
+    {typ:"tlac", nadpis:"Píšeme", text:"Písané e a E na opakovanie: obťahovanie podľa šípky, bodky, potom samo, na konci slabiky a slová. Hodí sa k slovám lev, lese a veselá z dnešného čítania.", poznamka:"A4, čiernobiele. Zhora nadol je pomoc čoraz menšia. Píšte mäkkou ceruzkou.", subor:"sjl-pisanie-e.pdf"}
+  ]},
+
+/* ---------- 15. 12. 2026 (utorok) ---------- */
+{ id:"anj-farm-7-8-9", datum:"2026-12-15", predmet:"ANJ", obr:"🐰", kod:"ANJ-RE-2", slovnik:"u3",
+  nazov:"Seven, eight, nine: zajko, koza a psík",
+  uvod:"Dokončujeme tretiu lekciu: k zvieratkám z farmy pribúdajú dog, cat, rabbit, bird, goat a čísla seven, eight, nine. Dieťa počúva, ukazuje na prstoch a ráta zvieratká po anglicky.",
+  meta:["spolu s rodičom","5 minút","tablet so zvukom, 9 drobných hračiek alebo gombíkov"],
+  stdn:"ŠVP ANJ, Počúvanie s porozumením: „Rozoznať bežné, známe slová za predpokladu, že sú vyslovené zreteľne a pomaly v známom kontexte.“",
+  bloky:[
+    {typ:"pocuvanie", text:"Ťukni, vypočuj si a zopakuj nahlas. Pri číslach ukáž počet na prstoch.",
+     slova:[["🐶","a dog"],["🐱","a cat"],["🐰","a rabbit"],["🐦","a bird"],["🐐","a goat"],["7️⃣","seven birds"],["8️⃣","eight rabbits"],["9️⃣","nine dogs"]]},
+    {typ:"hadanka", text:"I have long ears. I can jump. I like carrots. What am I?", napoveda:"Mám dlhé uši. Viem skákať. Mám rád mrkvu. Kto som?", odpoved:"A rabbit – zajac 🐰"},
+    {typ:"spolu", text:"Rátanie do nine: položte na stôl kôpku 7, 8 alebo 9 gombíkov a povedzte, aké sú to zvieratká (napríklad rabbits). Dieťa ich po jednom presúva a ráta nahlas po anglicky: „one, two, three, four, five, six, seven, eight — eight rabbits!“ Potom chystá kôpku dieťa pre rodiča. Slovíčka si môžete precvičiť aj v Obrázkovom slovníku (tlačidlo nižšie)."}
+  ]},
+
+{ id:"sjl-v-tlieskame-hlasky", datum:"2026-12-15", predmet:"SJL", obr:"🌬️", kod:"SJL-PP-2",
+  nazov:"Slabiky a hlásky s V: so-va, ve-ve-rič-ka",
+  uvod:"Koľko slabík má sova a koľko veverička? Dnes trénujeme uši bez obrazovky: dieťa skladá slová zo slabík, počíta tlesknutia a hľadá malé v aj veľké V. K tomu list na písanie j, J.",
+  meta:["spolu s rodičom","5 minút","nič, k listu ceruzka"],
+  stdn:"ŠVP SJL, Písaná produkcia: „sluchové identifikovanie a rozlišovanie zvukov, slov, slabík, hlások“",
+  bloky:[
+    {typ:"hadanka", text:"Poviem ti slovo po slabikách: vá – za. Dávame do nej kvety s vodou. Čo je to?", odpoved:"Váza 🏺"},
+    {typ:"hadanka", text:"Poviem ti dlhé slovo po slabikách: ve – ve – rič – ka. Koľko má slabík a kto to je?", odpoved:"Veverička – 4 slabiky 🐿️"},
+    {typ:"rozhovor", zacni:"„Vytlieskajme spolu: so-va (dva tlesky), ve-ve-rič-ka (štyri tlesky). Ktoré slovo je dlhšie?“",
+     otazky:["Koľko slabík má slovo vlak? A slovo vajce?","Zlož slovo z hlások, ktoré poviem pomaly: v – l – k. A teraz: l – e – v.","Vymeň prvú hlásku v slove sila za v. Aké slovo vznikne? A keď v slove káva vymeníš k za l?"],
+     preteba:"Vlak aj vlk majú len jednu slabiku (v slove vlk tvorí slabiku hláska l). Skladanie po hláskach (v – l – k) robte len ústne, tablet jednotlivé spoluhlásky nevie čisto vysloviť. Riešenie: 1, 2 · vlk, lev · vila, láva."},
+    {typ:"spolu", text:"Krokovanie slov po izbe: postavte sa na jeden koniec izby. Rodič povie slovo s V a dieťa urobí toľko krokov dopredu, koľko má slovo slabík: vlak (1), so-va (2), va-gón (2), ve-se-lá (3), ko-ryt-nač-ka (4), ve-ve-rič-ka (4). Kto príde k stene, vyberá ďalšie slová pre rodiča."},
+    {typ:"tlac", nadpis:"Píšeme", text:"Písané j a J na opakovanie: obťahovanie podľa šípky, bodky, potom samo, na konci slabiky a slová. Pripomenie dolnú slučku a bodku až po dopísaní slova.", poznamka:"A4, čiernobiele. Zhora nadol je pomoc čoraz menšia. Píšte mäkkou ceruzkou.", subor:"sjl-pisanie-j.pdf"}
+  ]},
+
+/* ---------- 14. 12. 2026 (pondelok) ---------- */
+{ id:"mat-pribehy-9", datum:"2026-12-14", predmet:"MAT", obr:"🎄", kod:"MAT-CO-5",
+  nazov:"Vianočné ozdoby: príbehy na plus a mínus do 9",
+  uvod:"Pred Vianocami upevňujeme čísla 8 a 9. Koľko gúľ visí na vetvičke a koľko medovníkov ostalo na tanieri? Na tablete spájame kocky do 9, doma hráme obchod s ozdobami a list zhrnie celý týždeň.",
+  meta:["dieťa samo aj s rodičom","8 minút","tablet, 9 gombíkov alebo medovníkov"],
+  stdn:"ŠVP MAT, Čísla a operácie s číslami: „analyzovanie a navrhovanie metód riešenia jednoduchých slovných úloh na sčítanie a odčítanie – zväčšenie/zmenšenie čísla o niekoľko jednotiek“",
+  bloky:[
+    {typ:"hadanka", text:"Na jednej vetvičke visia 4 červené gule a na druhej 5 zlatých gúľ. Koľko gúľ visí na oboch vetvičkách spolu?", odpoved:"9 gúľ (4 + 5 = 9)"},
+    {typ:"hadanka", text:"Na tanieri bolo 8 medovníkov. Ježko Bodliak zjedol 3 medovníky. Koľko medovníkov ostalo na tanieri?", odpoved:"5 medovníkov (8 − 3 = 5)"},
+    {typ:"aktivita", text:"Koľko kociek je spolu? Dve kôpky kociek sa spoja do jednej. Pri Výzve dieťa najprv odhadne.",
+     hra:{druh:"kocky", rezim:"spoj", urovne:[["●","Ľahšie",{max:7}],["●●","Bežné",{max:9}],["●●●","Výzva",{max:10}]], predvolena:1, kol:4}},
+    {typ:"spolu", text:"Tanier s medovníkmi: dajte na tanier najviac 9 gombíkov, orieškov alebo naozajstných medovníkov. Raz vymýšľa príbeh rodič („Na tanieri bolo 6 medovníkov, upiekli sme ešte 3, koľko je spolu?“), druhýkrát dieťa. Rodič sa občas schválne pomýli o 1, aby ho dieťa opravilo a ukázalo na kúskoch, prečo."},
+    {typ:"rozhovor", zacni:"„Keď mám 6 ozdôb a chcem ich mať 9, musím pridávať, alebo uberať?“",
+     otazky:["Koľko je 5 a 4 spolu? A koľko je 9 bez 4?","Na stromčeku je 8 hviezdičiek: 5 je hore, zvyšok dole. Koľko je dole?","Vymysli vianočnú úlohu, ktorej výsledok bude presne 8."],
+     preteba:"Keď dieťa vidí naraz 5 + 4 = 9 aj 9 − 4 = 5, začína chápať, že odčítanie je opačný krok k sčítaniu. Riešenie: 9, 5 · dole sú 3 hviezdičky."},
+    {typ:"tlac", urovne:3, text:"List na celý týždeň: počítanie s 8 a 9 na vežiach, vrecúškach a v číselnom rade, rozklad deviatky, porovnávanie a slovná úloha. Výzva: pyramídy, trojičky čísel a vláčik počítania.", subor:"mat-pribehy-9.pdf"}
+  ]},
+
+{ id:"sjl-v-vlak-vevericka", datum:"2026-12-14", predmet:"SJL", obr:"🐿️", pismenka:"AMELIJOSUV:obrazok", kod:"SJL-PP-2",
+  nazov:"Písmeno V: vlak, vlk, veverička",
+  uvod:"Nové písmeno týždňa: malé v aj veľké V. Znie ako fúkanie vetra za oknom: vvv. Dieťa vyberá obrázky na V, prečíta prvé jednoduché slabiky a slová (sova, volá, vila), vyrieši hádanku a zahrá sa na vietor. K tomu nový list na písanie v, V.",
+  meta:["dieťa samo aj s rodičom","5 minút","tablet so zvukom, k listu ceruzka"],
+  stdn:"ŠVP SJL, Elementárne čítanie: „sluchové identifikovanie a rozlišovanie zvukov, slov, slabík, hlások“",
+  bloky:[
+    {typ:"aktivita", text:"Ťukni na obrázky, ktoré sa začínajú na V. Keď ťukneš, obrázok sa ozve.",
+     hra:{druh:"vyber", spravne:"V", polozky:[["🚆","vlak"],["🐺","vlk"],["🦉","sova"],["🐿️","veverička"],["🦊","líška"],["🥚","vajce"],["👂","ucho"],["📷","fotoaparát"]]}},
+    {typ:"pocuvanie", citanie:true, jazyk:"sk-SK", text:"Prečítaj nahlas prvé slabiky a slová s písmenom V. Potom ťukni na kartičku a skontroluj sa.",
+     slova:[["","va"],["","ve"],["","vi"],["","vo"],["","vu"],["","sova"],["","vila"],["","volá"]]},
+    {typ:"hadanka", text:"Skáče po stromoch, má huňatý chvost a zbiera oriešky. Začína sa na V. Kto je to?", odpoved:"Veverička 🐿️"},
+    {typ:"spolu", text:"Hra na zimný vietor: rodič hovorí slová. Keď sa slovo začína na hlásku V (vlak, voda, vlk, vajce, váza, vankúš), dieťa zafúka vvv a rozkýva ruky ako konáre vo vetre. Keď sa začína inak (sova, mama, líška, fotoaparát, ucho), stojí ticho ako strom. Pozor: slová vták a včela vynechajte, tam V na začiatku znie ako F. Na záver skladajte slová k obrázkom v Písmenkových kockách (tlačidlo nižšie)."},
+    {typ:"tlac", nadpis:"Píšeme", text:"Nové písané v a V na jednej strane. Najprv obťahovanie sivých písmen podľa šípky, potom bodky, potom samo. Na konci slabiky va, ve, vi, Vo a slová lev, sova, volá, vila. Stačí kúsok denne.", poznamka:"A4, čiernobiele. Zhora nadol je pomoc čoraz menšia. Píšte mäkkou ceruzkou.", subor:"sjl-pisanie-v.pdf"},
+    {typ:"rozhovor", zacni:"„Prilož horné zuby jemne na spodnú peru a zafúkaj so zvukom: vvv. Cítiš, ako pera šteklí?“",
+     otazky:["Začína sa na V slovo veverička? A slovo sova?","Povedz tri veci doma alebo vonku, ktoré sa začínajú na hlásku V.","Kde počuješ V v slove sova: na začiatku, alebo v strede? A v slove káva?"],
+     preteba:"Hlásku V vyslovujte čisto „vvv“, nie „vé“. Pri slovách ako vták alebo včela počuť na začiatku [f], preto ich pri trénovaní prvej hlásky nepoužívame; podobne v slove lev na konci počuť [u]. V slovách sova a káva je V pekne počuť v strede."}
+  ]},
+
+/* =========================================================
    TÝŽDEŇ 7. – 13. 12. 2026
    Jan 4. 12.: SJL písmeno U (malé aj veľké, od 3. 12.), MAT číslo 8 a od 7. 12. číslo 9.
    ANJ upevňuje zvieratká z farmy a farby (u3). V piatok opakovanie MAT, v sobotu Kniha týždňa.
@@ -729,7 +889,7 @@ window.KARTY = [
      preteba:"Dĺžeň je čiarka nad samohláskou (á). Dlhú slabiku vyslovte natiahnuto („máá“). V šlabikári sú krátke a dlhé slabiky zvlášť."}
   ]},
 
-{ id:"mat-skaceme-6", datum:"2026-12-09", predmet:"MAT", obr:"🐰", kod:"MAT-CO-3",
+{ id:"mat-skaceme-6", datum:"2027-01-11", predmet:"MAT", obr:"🐰", kod:"MAT-CO-3",
   nazov:"Zajko skáče po číselnej osi do 6",
   uvod:"Sčítanie je skok doprava, odčítanie skok doľava. Dieťa najprv sčíta jahody na tablete a potom skáče po číslach 0 až 6 na zemi ako zajko po číselnej osi.",
   meta:["dieťa samo aj s rodičom","10 minút","tablet, papiere s číslami"],

@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="sk"><head><meta charset="utf-8"><title>Počítanie a príbehy s 8 a 9 – pracovný list na týždeň (3 úrovne)</title>
+<link rel="stylesheet" href="list.css">
+<style>
+  .veze2{display:grid;grid-template-columns:1fr 1fr;gap:3.5mm 6mm}
+  .veze2>div{display:flex;flex-direction:column;align-items:center;gap:1.8mm}
+  .veze2 .eq{display:flex;align-items:center;gap:1.5mm;font-size:23px;font-weight:700;white-space:nowrap}
+  .veze2 .okno{width:10mm;height:10mm}
+
+  .spolu{display:flex;flex-direction:column;gap:2.4mm}
+  .spolu>div{display:flex;align-items:center;gap:2mm;font-size:24px;font-weight:700}
+  .spolu .pic{width:9.5mm;height:9.5mm;stroke-width:5}
+  .spolu .sk{display:flex;gap:.7mm}
+  .spolu .eq{margin-left:auto;display:flex;align-items:center;gap:1.5mm;white-space:nowrap}
+  .spolu .okno{width:10.5mm;height:10.5mm}
+
+  .uber .pic{width:10.5mm;height:10.5mm;stroke-width:4.6}
+  .uber .sk{gap:1.1mm}
+  .vrec .pic.vr{width:12.5mm;height:12.5mm;stroke-width:3.8}
+
+  .rady2{display:grid;grid-template-columns:1fr 1fr;gap:4mm 8mm}
+  .rady2>div{display:flex;gap:1.5mm;justify-content:center}
+  .rady2 span{width:11.5mm;height:11.5mm;border:1.4px solid #111;border-radius:2mm;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700}
+  .rady2 span.p{border-style:dashed}
+
+  .tab9{display:flex;align-items:center;gap:3.5mm}
+  .tab9 .cel{width:13mm;height:13mm;border:2px solid #111;border-radius:2mm;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;flex:none}
+  .tab9 table{border-collapse:collapse}
+  .tab9 td{width:10mm;height:10mm;border:1.4px solid #111;text-align:center;font-size:20px;font-weight:700}
+  .tab9 td.p{border-style:dashed}
+
+  .priklady{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm 6mm}
+  .priklady>div{display:flex;align-items:center;gap:1.5mm;font-size:24px;font-weight:700;white-space:nowrap}
+  .priklady .okno{width:10.5mm;height:10.5mm}
+  .porov>div{font-size:23px}
+  .porov .okno{width:10mm;height:10mm}
+
+  .bus{display:flex;align-items:center;gap:5mm}
+  .bus .sk{display:flex;gap:.6mm;flex-wrap:wrap;max-width:54mm}
+  .bus .sk .pic{width:9.5mm;height:9.5mm;stroke-width:4.8}
+  .bus .eq{margin-left:auto;display:flex;align-items:center;gap:1.5mm;font-size:24px;font-weight:700;white-space:nowrap}
+  .bus .eq .okno{width:10.5mm;height:10.5mm}
+
+  .pyr-rad{display:flex;justify-content:space-around}
+  .pyr{display:flex;flex-direction:column;align-items:center;gap:1mm}
+  .pyr>div{display:flex;gap:1mm}
+  .pyr span{width:13mm;height:10mm;border:1.4px solid #111;display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:700}
+  .pyr span.p{border-style:dashed}
+
+  .troj2{display:flex;flex-direction:column;gap:2.8mm}
+  .troj{display:flex;align-items:center;gap:6mm;border-bottom:1px dotted #bbb;padding-bottom:2.8mm}
+  .troj:last-child{border-bottom:none;padding-bottom:0}
+  .troj .cisla{display:flex;flex-direction:column;align-items:center;gap:1.2mm;padding:1.6mm 3.5mm;border:1.6px solid #111;border-radius:3mm;font-size:22px;font-weight:700;min-width:28mm}
+  .troj .cisla .dole{display:flex;align-items:center;gap:1.5mm}
+  .troj .cisla .okno.m{width:8.5mm;height:8.5mm}
+  .troj .eqs{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:3mm 6mm}
+  .troj .eqs>div{display:flex;align-items:center;gap:1.5mm;font-size:22px;font-weight:700;white-space:nowrap}
+  .troj .eqs .okno{width:10mm;height:10mm}
+
+  .vlacik{display:flex;align-items:center;gap:6mm}
+  .vlacik .pic.l{width:23mm;height:23mm}
+  .rovn{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:3.5mm 6mm}
+  .rovn>div{display:flex;align-items:center;gap:1.5mm;font-size:23px;font-weight:700;white-space:nowrap}
+  .rovn .okno{width:10.5mm;height:10.5mm}
+
+  .chytak-box{display:flex;align-items:center;justify-content:space-between;gap:5mm}
+  .chytak{display:flex;flex-direction:column;gap:2.5mm;font-size:18.5px;font-weight:700}
+  .chytak .r{display:flex;align-items:center;gap:3mm}
+  .chytak .an{display:flex;gap:2.5mm;font-size:16px}
+  .chytak .an span{border:1.4px solid #111;border-radius:99px;padding:.3mm 3.5mm}
+  .chytak .okno{width:10mm;height:10mm}
+  .zvieratka{display:flex;align-items:center;gap:2mm}
+  .zvieratka .pic{width:18mm;height:18mm;stroke-width:3.4}
+</style></head>
+<body>
+
+<!-- =================================================================== -->
+<!-- ÚROVEŇ 1 – ĽAHŠIE                                                     -->
+<!-- =================================================================== -->
+<div class="list" data-uroven="1">
+  <header class="hlava" data-predmet="Matematika">Počítame s 8 a 9</header>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">1</span><span>Spočítaj sivé a pásikavé kocky vo veži. Vypočítaj, koľko kociek je spolu.</span></div>
+    <div class="plocha veze2">
+      <div><i veza="5 3" n="9" class="lezi"></i><span class="eq">5 + 3 = <span class="okno"></span></span></div>
+      <div><i veza="6 3" n="9" class="lezi"></i><span class="eq">6 + 3 = <span class="okno"></span></span></div>
+      <div><i veza="4 4" n="9" class="lezi"></i><span class="eq">4 + 4 = <span class="okno"></span></span></div>
+      <div><i veza="7 2" n="9" class="lezi"></i><span class="eq">7 + 2 = <span class="okno"></span></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">2</span><span>Prečiarkni toľko obrázkov, koľko uberáme. Vypočítaj, koľko ich ostalo.</span></div>
+    <div class="plocha spolu uber">
+      <div><span class="sk"><i o="jahoda" n="8"></i></span><span class="eq">8 − 3 = <span class="okno"></span></span></div>
+      <div><span class="sk"><i o="susienka" n="9"></i></span><span class="eq">9 − 4 = <span class="okno"></span></span></div>
+      <div><span class="sk"><i o="balon" n="9"></i></span><span class="eq">9 − 2 = <span class="okno"></span></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">3</span><span>Spolu je vždy 9 jabĺk. Niektoré sa skryli do vrecúška. Koľko jabĺk je vo vrecúšku?</span></div>
+    <div class="plocha spolu vrec">
+      <div><span class="sk"><i o="jablko" n="6"></i></span>+<i o="vrecusko" class="vr"></i><span class="eq">6 + <span class="okno"></span> = 9</span></div>
+      <div><span class="sk"><i o="jablko" n="4"></i></span>+<i o="vrecusko" class="vr"></i><span class="eq">4 + <span class="okno"></span> = 9</span></div>
+      <div><span class="sk"><i o="jablko" n="7"></i></span>+<i o="vrecusko" class="vr"></i><span class="eq">7 + <span class="okno"></span> = 9</span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">4</span><span>Ktoré čísla chýbajú v rade? Dopíš ich do prázdnych okienok.</span></div>
+    <div class="plocha rady2">
+      <div><span>5</span><span>6</span><span class="p"></span><span>8</span><span class="p"></span></div>
+      <div><span>9</span><span>8</span><span class="p"></span><span>6</span><span class="p"></span></div>
+    </div>
+  </section>
+
+  <footer class="pata">
+    <div class="rodic"><b>Pre rodiča:</b> List upevňuje čísla 8 a 9 na celý týždeň, stačí jedna úloha denne. Vo vežiach medzera po piatej kocke pomáha vidieť počet bez rátania po jednom. V úlohe 4 prvý rad stúpa nahor a druhý klesá nadol.
+      <b>Riešenie:</b> 1 – 8, 9, 8, 9 · 2 – 5, 5, 7 · 3 – 3, 5, 2 · 4 – 7, 9 a 7, 5.
+      <span class="std">MAT-CO-3, MAT-CO-4 · ŠVP MAT, Čísla a operácie s číslami: „modelovanie a využívanie rôznych rozkladov čísel“</span></div>
+    <div class="darilo"></div>
+  </footer>
+</div>
+
+<!-- =================================================================== -->
+<!-- ÚROVEŇ 2 – BEŽNÉ                                                      -->
+<!-- =================================================================== -->
+<div class="list" data-uroven="2">
+  <header class="hlava" data-predmet="Matematika">Rozklad 9 a príbehy</header>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">1</span><span>Rozlož číslo 9 na dve časti. Hore a dole je spolu vždy 9. Dopíš prázdne políčka.</span></div>
+    <div class="plocha tab9">
+      <span class="cel">9</span>
+      <table>
+        <tr><td>0</td><td>1</td><td class="p"></td><td>3</td><td class="p"></td><td>5</td><td>6</td><td class="p"></td><td>8</td><td class="p"></td></tr>
+        <tr><td class="p"></td><td class="p"></td><td>7</td><td class="p"></td><td>5</td><td class="p"></td><td class="p"></td><td>2</td><td class="p"></td><td>0</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">2</span><span>Dopíš chýbajúce číslo do okienka.</span></div>
+    <div class="plocha priklady">
+      <div>8 − <span class="okno"></span> = 5</div>
+      <div>3 + <span class="okno"></span> = 9</div>
+      <div>9 − 6 = <span class="okno"></span></div>
+      <div><span class="okno"></span> + 5 = 8</div>
+      <div>9 − <span class="okno"></span> = 0</div>
+      <div>2 + 7 = <span class="okno"></span></div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">3</span><span>Porovnaj. Napíš do okienka znak &lt;, &gt; alebo =.</span></div>
+    <div class="plocha priklady porov">
+      <div>6 + 3 <span class="okno"></span> 8</div>
+      <div>8 − 4 <span class="okno"></span> 4</div>
+      <div>5 + 3 <span class="okno"></span> 9</div>
+      <div>9 − 2 <span class="okno"></span> 6</div>
+      <div>4 + 4 <span class="okno"></span> 9 − 1</div>
+      <div>9 − 5 <span class="okno"></span> 3</div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">4</span><span>Ježko Bodliak niesol 9 jabĺk. 3 jablká dal veveričke. Koľko jabĺk mu ostalo? Napíš príklad.</span></div>
+    <div class="plocha bus">
+      <i o="jezko" class="l"></i><span class="sk"><i o="jablko" n="9"></i></span>
+      <span class="eq"><span class="okno"></span> − <span class="okno"></span> = <span class="okno"></span></span>
+    </div>
+  </section>
+
+  <footer class="pata">
+    <div class="rodic"><b>Pre rodiča:</b> List patrí k celému týždňu, stačia jedna alebo dve úlohy denne. V úlohe 1 sú všetky rozklady deviatky: keď horné číslo rastie o 1, dolné klesá o 1. V úlohe 4 si dieťa môže vziať 3 jablká prečiarknutím na obrázku.
+      <b>Riešenie:</b> 1 – dole 9, 8, hore 2, dole 6, hore 4, dole 4, 3, hore 7, dole 1, hore 9 · 2 – 3, 6, 3, 3, 9, 9 · 3 – &gt;, =, &lt;, &gt;, =, &gt; · 4 – 9 − 3 = 6.
+      <span class="std">MAT-CO-4, MAT-CO-5 · ŠVP MAT, Čísla a operácie s číslami: „analyzovanie a navrhovanie metód riešenia jednoduchých slovných úloh na sčítanie a odčítanie – zväčšenie/zmenšenie čísla o niekoľko jednotiek“</span></div>
+    <div class="darilo"></div>
+  </footer>
+</div>
+
+<!-- =================================================================== -->
+<!-- ÚROVEŇ 3 – VÝZVA                                                      -->
+<!-- =================================================================== -->
+<div class="list" data-uroven="3">
+  <header class="hlava" data-predmet="Matematika">Pyramídy, trojičky a vláčik</header>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">1</span><span>Sčítacia pyramída: každá tehlička je súčtom dvoch tehličiek pod ňou. Dopíš prázdne tehličky.</span></div>
+    <div class="plocha pyr-rad">
+      <div class="pyr">
+        <div><span class="p"></span></div>
+        <div><span class="p"></span><span class="p"></span></div>
+        <div><span>1</span><span>3</span><span>2</span></div>
+      </div>
+      <div class="pyr">
+        <div><span class="p"></span></div>
+        <div><span>5</span><span class="p"></span></div>
+        <div><span class="p"></span><span>2</span><span>1</span></div>
+      </div>
+      <div class="pyr">
+        <div><span>9</span></div>
+        <div><span>6</span><span class="p"></span></div>
+        <div><span class="p"></span><span>2</span><span class="p"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">2</span><span>Doplň chýbajúce číslo do trojičky a napíš z nej jeden príklad na plus a jeden na mínus.</span></div>
+    <div class="plocha troj2">
+      <div class="troj">
+        <div class="cisla"><span>8</span><span class="dole">3 · <span class="okno m"></span></span></div>
+        <div class="eqs">
+          <div><span class="okno"></span> + <span class="okno"></span> = <span class="okno"></span></div>
+          <div><span class="okno"></span> − <span class="okno"></span> = <span class="okno"></span></div>
+        </div>
+      </div>
+      <div class="troj">
+        <div class="cisla"><span>9</span><span class="dole">2 · <span class="okno m"></span></span></div>
+        <div class="eqs">
+          <div><span class="okno"></span> + <span class="okno"></span> = <span class="okno"></span></div>
+          <div><span class="okno"></span> − <span class="okno"></span> = <span class="okno"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">3</span><span>Vláčik počítania: počítaj postupne zľava doprava a dopíš výsledok.</span></div>
+    <div class="plocha vlacik">
+      <i o="rusen" class="l"></i>
+      <div class="rovn">
+        <div>4 + 5 − 3 = <span class="okno"></span></div>
+        <div>9 − 6 + 5 = <span class="okno"></span></div>
+        <div>3 + 4 + 2 = <span class="okno"></span></div>
+        <div>8 − 5 + 6 = <span class="okno"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="uloha">
+    <div class="zadanie"><span class="c">4</span><span>Chyták: Sova Hu má 8 orieškov a veverička má o 1 oriešok viac. Majú spolu viac ako 10 orieškov, alebo menej?</span></div>
+    <div class="plocha chytak-box">
+      <div class="chytak">
+        <div class="r">Koľko orieškov má veverička? <span class="okno"></span></div>
+        <div class="r">Spolu majú (zakrúžkuj): <span class="an"><span>viac</span><span>menej</span></span></div>
+      </div>
+      <div class="zvieratka"><i o="sova"></i><i o="vevericka"></i></div>
+    </div>
+  </section>
+
+  <footer class="pata">
+    <div class="rodic"><b>Pre rodiča:</b> V tretej pyramíde postupujte zhora nadol (do 9 od 6 chýbajú 3). Vo vláčiku si medzivýsledok prvých dvoch čísel možno podržať na prstoch. V chytáku netreba počítať do 17: veverička má 9 a už 8 + 2 by bolo 10, takže spolu je to určite viac.
+      <b>Riešenie:</b> 1 – prvá: stred 4, 5, vrch 9; druhá: dole 3, stred 3, vrch 8; tretia: stred 3, dole 4 a 1 · 2 – chýba 5 (3 + 5 = 8, 8 − 3 = 5 alebo 8 − 5 = 3); chýba 7 (2 + 7 = 9, 9 − 7 = 2 alebo 9 − 2 = 7) · 3 – 6, 8, 9, 9 · 4 – 9, viac.
+      <span class="std">MAT-CO-3, MAT-CO-5 · ŠVP MAT, Čísla a operácie s číslami: „znalosť a používanie statických a dynamických modelov sčítania a odčítania“</span></div>
+    <div class="darilo"></div>
+  </footer>
+</div>
+
+<script src="obrazky.js"></script><script src="nastroje.js"></script>
+</body></html>
