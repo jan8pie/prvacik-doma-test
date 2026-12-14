@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Botov Kód – Informatika</title>
+  <link rel="stylesheet" href="kodovanie.css">
+</head>
+<body>
+  <div class="app-wrap">
+    <!-- Hlavička kompatibilná s webom Prváčik doma -->
+    <header class="hlavicka">
+      <div class="hlavicka-l">
+        <a class="btn-spat" href="index.html" id="btn-spat">← <span data-t="back">Späť</span></a>
+        <span class="stitok-predmet" data-t="subject">Informatika</span>
+        <h1 id="nadpis-hry">Botov Kód</h1>
+      </div>
+
+      <div class="hlavicka-p">
+        <div class="seg" role="group" aria-label="Jazyk">
+          <button type="button" id="lang-sk" aria-pressed="true">SK</button>
+          <button type="button" id="lang-en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="btn-ikon" id="btn-zvuk" aria-pressed="true" title="Zvuk">🔊</button>
+        <button type="button" class="btn-dieta" id="btn-dieta">📱 <span data-t="childBtn">Podať dieťaťu</span></button>
+      </div>
+    </header>
+
+    <!-- Horná lišta v režime pre dieťa -->
+    <div class="detska-lista">
+      <div class="hlavicka-l">
+        <span class="stitok-predmet" data-t="subject">Informatika</span>
+        <strong id="detsky-nazov">Botov Kód</strong>
+      </div>
+      <div class="hlavicka-p">
+        <div class="seg" role="group" aria-label="Jazyk">
+          <button type="button" id="lang-sk-d" aria-pressed="true">SK</button>
+          <button type="button" id="lang-en-d" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="btn-podrz" id="btn-podrz-spat">
+          <div class="btn-podrz-plneni" id="podrz-plneni"></div>
+          <span data-t="exitHold">Podrž pre návrat</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Zbalený návod (Pravidlo 50) -->
+    <details class="navod-details">
+      <summary id="navod-nadpis">Ako to funguje (pre rodiča a učiteľa)</summary>
+      <div class="navod-body" id="navod-body"></div>
+    </details>
+
+    <!-- Výber úrovne a levelov -->
+    <section class="horna-lista" aria-label="Výber úrovne">
+      <div class="seg uroven-seg" id="uroven-seg" role="group" aria-label="Obťažnosť"></div>
+      <div class="level-pasy" id="level-pasy"></div>
+      <div class="nalepky-odznak" id="nalepky-odznak">⭐ <span id="nalepky-pocet">0</span> / 12</div>
+    </section>
+
+    <!-- Hlavné dvojpaneľové javisko -->
+    <main class="hlavna-plocha">
+      <!-- Ľavý panel: Svet a ovládanie -->
+      <section class="panel" aria-label="Herná mriežka">
+        <div class="prichod-bublina" id="stav-bublina">
+          <div class="vevericka-box" id="vevericka-box" aria-hidden="true"></div>
+          <div class="bublina-text">
+            <div class="bublina-nadpis">
+              <span id="level-nazov">1. Prvý diamant</span>
+              <span class="tema-odznak" id="tema-odznak">Kocková lúka</span>
+            </div>
+            <div class="bublina-sprava" id="level-zadanie">Prejdi tri políčka rovno a zober diamant!</div>
+            <div class="bublina-rada" id="level-rada"></div>
+          </div>
+          <button type="button" class="btn-ikon btn-citaj" id="btn-citaj" title="Prečítať">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+            <span data-t="readAloud">Prečítať</span>
+          </button>
+        </div>
+
+        <div class="scena-obal" id="scena-obal">
+          <div class="mriezka-plocha" id="mriezka-plocha"></div>
+        </div>
+
+        <div class="ciele-riadok">
+          <div class="ciel-odznak" id="ciel-odznak"></div>
+          <span id="krok-info"></span>
+        </div>
+
+        <div class="ovladanie-spustenia">
+          <button type="button" class="btn-run" id="btn-run">▶ <span data-t="runBtn">RUN</span></button>
+          <button type="button" class="btn-step" id="btn-step">⏭ <span data-t="stepBtn">STEP</span></button>
+          <button type="button" class="btn-reset" id="btn-reset">↺ <span data-t="resetBtn">RESET</span></button>
+          <button type="button" class="btn-ikon" id="btn-rychlost" title="Rýchlosť">🐢 <span id="rychlost-text">Pomaly</span></button>
+        </div>
+      </section>
+
+      <!-- Pravý panel: Bloky a program -->
+      <section class="panel" aria-label="Programovanie blokmi">
+        <div class="panel-nadpis">
+          <h2 id="paleta-nadpis">Príkazy (Blocks)</h2>
+          <span class="pocitadlo-blokov" id="pocitadlo-blokov">0 / 4 blokov</span>
+        </div>
+
+        <div class="paleta" id="paleta"></div>
+
+        <div class="ciele-vkladania" id="ciele-vkladania">
+          <span id="ciel-vkladania-text">Pridávam do hlavného programu</span>
+          <button type="button" class="btn-spat" id="btn-vycistit" style="min-height:30px;padding:2px 10px;font-size:12px;">🗑 <span data-t="clearBtn">Vyčistiť</span></button>
+        </div>
+
+        <div class="pracovna-plocha" id="pracovna-plocha">
+          <div class="when-run-hlava">▶ <span data-t="whenRun">when run</span></div>
+          <div class="zoznam-blokov" id="zoznam-blokov"></div>
+        </div>
+
+        <div class="kos-zona" id="kos-zona">
+          <span id="kos-text">💡 Ťukni na blok pre pridanie, alebo presúvaj myšou.</span>
+          <span>🗑️</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pätička ŠVP -->
+    <footer class="pata-svp" id="pata-svp"></footer>
+  </div>
+
+  <!-- Víťazný prekryv -->
+  <div class="vyhra-prekryv" id="vyhra-prekryv" role="dialog" aria-modal="true" aria-labelledby="vyhra-nadpis">
+    <div class="vyhra-karta">
+      <div class="vyhra-hviezda">⭐</div>
+      <h3 id="vyhra-nadpis">Hotovo, výborne!</h3>
+      <p id="vyhra-detail"></p>
+      <p id="vyhra-dieta-info" style="display:none;font-weight:700;"></p>
+      <div class="vyhra-tlacidla">
+        <button type="button" class="btn-sek" id="btn-znova">↺ Skúsiť znova</button>
+        <button type="button" class="btn-prim" id="btn-dalsi">Ďalší level →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="kodovanie-levely.js"></script>
+  <script src="kodovanie.js"></script>
+</body>
+</html>
